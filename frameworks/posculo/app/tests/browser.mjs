@@ -14,8 +14,12 @@ try {
     await p.locator('#v22 .place').click();
     assert.equal(await p.locator('.popover-body li').count(),2);
     await p.locator('.popover-body li:last-child .rtext').click();
-    assert.match(await p.locator('.popover-body').innerText(),/commentans/);
-    await p.keyboard.press('Escape');
+    await p.locator('[data-page="10v"] .sel').waitFor();
+    assert.equal(await p.locator('#v22 .on').innerText(),'commentans');
+    await p.locator('#v22 .on').click();
+    await p.locator('.popover-body [data-source-id="bergamo"]').click();
+    await p.locator('[data-page="10r"] .sel').waitFor();
+    assert.equal(await p.locator('#v22 .on').innerText(),'commentus');
     await p.locator('#v18 .vn').click();
     await p.locator('[data-w="berlin"]').click();
     await p.locator('[data-page="10v"] .sel').waitFor();

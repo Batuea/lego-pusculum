@@ -140,34 +140,62 @@
     }
     if(groups.size>1)return {...p,groups:[...groups.values()]};
   }
+  // Use the source tabs as the canonical URLs for Express and offline pages.
+  function visitReading(p,source){
+    if(source===witness){
+      revealReading(p);
+      return;
+    }
+    const tab=all('[data-w]').find(el=>el.dataset.w===source);
+    const hash=new URLSearchParams(params);
+    hash.set('v',String(p.verse));
+    hash.set('locus',p.id);
+    location.assign(tab.getAttribute('href').split('#')[0]+'#'+hash);
+  }
+  function revealReading(p){
+    close();
+    select(String(p.verse),true);
+    const words=all('[data-locus="'+p.id+'"]');
+    words.forEach(el=>el.classList.add('on'));
+    // An omission has no token to focus. Show the verse instead.
+    (words[0]||$('#v'+p.verse+' .vn')).focus({preventScroll:true});
+  }
   function readings(parent,p){
     const ul=add(parent,'ul','');
     for(const group of p.groups){
       const li=add(ul,'li','');
       for(const r of group){
-        const ids=r.support[r.ids.includes(witness)?witness:r.ids[0]];
-        if(!ids.length)add(li,'i',L.omission);
+        const source=r.ids.includes(witness)?witness:r.ids[0];
+        const ids=r.support[source];
+        const jump=()=>visitReading(p,source);
+        if(!ids.length)add(li,'button',L.omission,'rtext',jump);
         if(r.state==='illegible')add(li,'i',L.illegible);
         for(const [i,id] of ids.entries()){
           const t=tokens[id];
           if(i)li.append(t.space);
-          const btn=add(li,'button',t.text,'rtext',()=>navigate(p,t,true));
-          if(!t.analysis)btn.onclick=()=>navigate(p,t,false);
+          const btn=add(li,'button',t.text,'rtext',jump);
+          btn.title=witnesses[source].label+' II.'+p.verse;
           if(root.classList.contains('show-expansions')&&t.abbr.length)add(li,'small',L.abbr+' '+t.abbr.map(k=>t.text[k]).join(''));
         }
         if(p.category==='space')add(li,'small','␣ × '+r.space.length);
         for(const cat of ['manuscripts','printed_editions']){
-          const labels=r.ids.map(s=>witnesses[s]).filter(w=>w.category===cat).map(w=>w.label);
-          if(labels.length)add(li,'span',L[cat]+', '+labels.join(', '),'wits');
+          const supporting=r.ids.filter(id=>witnesses[id].category===cat);
+          if(!supporting.length)continue;
+          const line=add(li,'span',L[cat]+', ','wits');
+          supporting.forEach((id,index)=>{
+            if(index)line.append(', ');
+            const button=add(line,'button',witnesses[id].label,'source-link',()=>visitReading(p,id));
+            button.dataset.sourceId=id;
+          });
         }
       }
     }
   }
-  function navigate(p,t,analysis){
+  function navigate(p){
     const target=$('[data-locus="'+p.id+'"]')||$('#v'+p.verse+' .vn');
     select(String(p.verse),true);
     target.focus({preventScroll:true});
-    open(target,p,t||tokens[target.id],analysis);
+    open(target,p,tokens[target.id]);
   }
   function refresh(){
     close();
@@ -223,7 +251,8 @@
   function showAnalysis(t){
     const a=t?.analysis;
     if(!a){add(body,'p',L.missing);return}
-    add(body,'small',L.suggest+' ('+L.basis[a.basis]+')');
+    const basis=L.basis?.[a.basis] || a.basis;
+    add(body,'small',L.suggest+(basis?' ('+basis+')':''));
     add(body,'strong',a.suggested_meaning||L.review);
     add(body,'p',a.surface+' → '+(a.lemma||'—'));
     if(a.lookup&&a.lookup!==a.surface)add(body,'small',L.lookup+' '+a.lookup);
@@ -285,5 +314,8 @@
     });
     refresh();
   }
-  select(selected,Number(selected)>4);
+  const destination=active.get(params.get('locus'));
+  params.delete('locus');
+  if(destination&&String(destination.verse)===selected)revealReading(destination);
+  else select(selected,Number(selected)>4);
 })();

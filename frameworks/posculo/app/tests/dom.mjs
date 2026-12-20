@@ -15,7 +15,7 @@ function render(id,hash='',width=1100){
   const select=$('#folio');
   Object.defineProperty(select,'value',{writable:true,value:''});
   window.Element.prototype.scrollIntoView=function(){};
-  const location={hash};
+  const location={hash,assign(url){this.destination=url}};
   vm.runInNewContext(fs.readFileSync('public/js/facsimile.js','utf8'),{
     document,window,location,URLSearchParams,innerWidth:width,innerHeight:900,
     CSS:{escape:s=>s},history:{replaceState(a,b,h){location.hash=h}}
@@ -50,7 +50,17 @@ for(const width of [390,1100]){
   assert.match($('.popover-body').textContent,/commentus/);
   $('#tabs button:first-child').click();
   $('.popover-body li:last-child .rtext').click();
-  assert.match($('.popover-body').textContent,/commentans/);
+  assert.equal(location.destination,'/confronto/2?w=berlin#v=22&locus=b2-v022-c02');
+  const landed=render('berlin','#'+location.destination.split('#')[1],width);
+  assert.equal(landed.$('#v22 .on').textContent,'commentans');
+  assert.ok(landed.$('[data-page="10v"] .sel'));
+  assert.equal(landed.$('#popover').hidden,true);
+  $('.popover-body [data-source-id="ellissen_1857"]').click();
+  assert.match(location.destination,/w=ellissen_1857#v=22&locus=b2-v022-c02/);
+  $('#place-b2-v022-c02 [data-source-id="bergantini_1740"]').click();
+  assert.match(location.destination,/w=bergantini_1740#v=22&locus=b2-v022-c02/);
+  $('#place-b2-v022-c02 [data-source-id="bergamo"]').click();
+  assert.equal($('#v22 .on').textContent,'commentus');
   document.dispatchEvent(Object.assign(new window.Event('keydown'),{key:'Escape'}));
   assert.equal($('#popover').hidden,true);
   $('#v1 .token').click();

@@ -58,3 +58,6 @@ input {accent-color:var(--main)}
 #analysis-toggle {align-self:flex-end;margin-left:auto}
 #analysis-toggle span {font-size:.75em}
 .facs:has(#analysis-toggle[aria-pressed="false"]) .token:not(.place) {cursor:default;color:inherit}
+
+.wits .source-link {text-decoration:underline;text-underline-offset:3px}
+.wits .source-link:hover,.wits .source-link:focus-visible {color:var(--accent)}
