@@ -31,4 +31,4 @@ app.get('/lang/:code', (req, res) => {
   res.cookie('lang', code, { maxAge: 365 * 24 * 3600 * 1000, sameSite: 'lax' });
   res.redirect(next);
 });
-app.use((req,res)=>res.status(404).send('404 · Lego Pusculum')); module.exports=app;
+app.use((req,res)=>res.status(404).send('404 | Lego Pusculum')); module.exports=app;

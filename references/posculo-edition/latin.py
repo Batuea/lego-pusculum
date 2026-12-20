@@ -1,4 +1,4 @@
-"""LegoPosculum • Latin reading aid for Constantinopoleos II.1–24.
+"""LegoPosculum, Latin reading aid for Constantinopoleos II.1–24.
 Python 3.10+, standard library. Original project glosses, not Logeion definitions.
 python3 latin.py commentus "Crimina commentus fidei"
 python3 latin.py --tei sources/tei/*.xml > analyses.json

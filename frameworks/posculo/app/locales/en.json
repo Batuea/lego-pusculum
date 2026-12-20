@@ -7,7 +7,7 @@
   "read": "Compare sources",
   "comment": "Philological commentary pending.",
   "translation": "No verified translation available.",
-  "method": "Diplomatic TEI transcriptions. CSV tables link eScriptorium polygons to verses. Automated word alignments await editorial review. Prints are listed separately. English glosses are suggestions from the local glossary.",
+  "method": "The comparison covers the first 24 verses of Book II. Select a verse to locate it in the facsimile or an underlined word to compare readings. The TEI transcriptions are linked to lines marked in eScriptorium. The automated collation and English glosses are provisional.",
   "credit": "Sources and images",
   "filters": "Sources and comparison settings",
   "all": "All",
@@ -28,7 +28,7 @@
   "close": "Close",
   "review": "For review",
   "reviewed": "Reviewed",
-  "suggest": "Project glossary · suggestion",
+  "suggest": "Suggested gloss",
   "verse": "Verse",
   "page": "Page",
   "prev": "Previous",
@@ -43,5 +43,12 @@
   "original": "Original forms",
   "linked": "Linked loci",
   "loading": "Loading…",
-  "group": "Comparison"
+  "group": "Comparison",
+  "prototype": "Digital edition prototype",
+  "adapted": "Interface adapted from",
+  "basis": {
+    "context cue": "context cue",
+    "glossary order": "first glossary entry",
+    "review": "for review"
+  }
 }

@@ -153,12 +153,12 @@
           if(i)li.append(t.space);
           const btn=add(li,'button',t.text,'rtext',()=>navigate(p,t,true));
           if(!t.analysis)btn.onclick=()=>navigate(p,t,false);
-          if(t.abbr.length)add(li,'small',L.abbr+' · '+t.abbr.map(k=>t.text[k]).join(''));
+          if(root.classList.contains('show-expansions')&&t.abbr.length)add(li,'small',L.abbr+' '+t.abbr.map(k=>t.text[k]).join(''));
         }
         if(p.category==='space')add(li,'small','␣ × '+r.space.length);
         for(const cat of ['manuscripts','printed_editions']){
           const labels=r.ids.map(s=>witnesses[s]).filter(w=>w.category===cat).map(w=>w.label);
-          if(labels.length)add(li,'span',L[cat]+' · '+labels.join(', '),'wits');
+          if(labels.length)add(li,'span',L[cat]+', '+labels.join(', '),'wits');
         }
       }
     }
@@ -172,7 +172,14 @@
   function refresh(){
     close();
     const sources=checked('source'),cats=checked('cat'),ignore=checked('ignore');
-    for(const key of ['source','cat','ignore'])params.set(key,checked(key).join(','));
+    root.classList.toggle('show-expansions',cats.includes('abbr'));
+    // Keep shared links short. Store only settings changed from the initial markup.
+    for(const key of ['source','cat','ignore']){
+      const defaults=all('[data-'+key+'][checked]').map(el=>el.dataset[key]).join(',');
+      const value=checked(key).join(',');
+      if(value===defaults)params.delete(key);
+      else params.set(key,value);
+    }
     remember();
     active.clear();
     const list=$('.places');
@@ -190,7 +197,7 @@
       for(const link of edition.links.filter(l=>l.ids.includes(p.id))){
         for(const id of link.ids.filter(id=>id!==p.id && places[id])){
           const btn=add(li.lastElementChild,'li',link.note+' ');
-          add(btn,'button',L.linked+' · II.'+places[id].verse,'wits',()=>{
+          add(btn,'button',L.linked+' II.'+places[id].verse,'wits',()=>{
             if(active.has(id))navigate(active.get(id));
             else select(String(places[id].verse),true);
           });
@@ -198,7 +205,7 @@
       }
     }
     if(!active.size)add(list,'li',L.empty);
-    $('#count').textContent=active.size+' · '+L.variants;
+    $('#count').textContent=active.size+' '+L.variants.toLowerCase();
     all('[data-token]').forEach(a=>{
       const t=tokens[a.id],on=sources.includes(witness)&&active.has(t.locus);
       a.classList.toggle('place',on);
@@ -216,14 +223,14 @@
   function showAnalysis(t){
     const a=t?.analysis;
     if(!a){add(body,'p',L.missing);return}
-    add(body,'small',L.suggest+' · '+a.basis);
+    add(body,'small',L.suggest+' ('+L.basis[a.basis]+')');
     add(body,'strong',a.suggested_meaning||L.review);
     add(body,'p',a.surface+' → '+(a.lemma||'—'));
-    if(a.lookup&&a.lookup!==a.surface)add(body,'small',L.lookup+' · '+a.lookup);
-    if(a.enclitic)add(body,'small','-'+a.enclitic+' · '+a.enclitic_meaning);
+    if(a.lookup&&a.lookup!==a.surface)add(body,'small',L.lookup+' '+a.lookup);
+    if(a.enclitic)add(body,'small','-'+a.enclitic+' ('+a.enclitic_meaning+')');
     const ul=add(body,'ul','');
     for(const c of a.candidates){
-      const li=add(ul,'li',c.lemma+' · '+c.meaning);
+      const li=add(ul,'li',c.lemma+', '+c.meaning);
       add(li,'small',c.morphology+' '+c.matched_cues.join(', '));
       const link=add(li,'a','Logeion ↗');link.href=c.logeion;link.target='_blank';link.rel='noreferrer';
     }
@@ -238,7 +245,7 @@
     pop.hidden=false;
     function display(mode){
       tabs.replaceChildren();body.replaceChildren();
-      $('#popover-title').textContent=L[mode]+' · II.'+selected;
+      $('#popover-title').textContent=L[mode]+' II.'+selected;
       if(analysisEnabled&&p&&t?.analysis){
         tabs.setAttribute('role','tablist');
         for(const key of ['variants','analysis']){

@@ -1,9 +1,9 @@
 <%- include('partials/head') %><%- include('partials/nav') %>
-<main class="wrap progetto"><h1>Ubertino Posculo</h1><%- include('partials/poem-header') %>
-<p><%= __('editor') %> Batu Atlamaz · Digital Scholarly Edition — Research Prototype</p>
+<main class="wrap progetto"><p>Ubertino Posculo</p><%- include('partials/poem-header') %>
+<p><%= __('editor') %> Batu Atlamaz</p>
 <p><%= __('method') %></p><h2><%= __('credit') %></h2>
 <% for(const category of ['manuscripts','printed_editions']){ %>
 <h3><%= __(category) %></h3>
 <% for(const w of sources.filter(s=>s.category===category)){ %>
-<p><a href="<%= url('facsimile',w.id) %>"><%= w.label %></a> · <%= w.imageCredit %> <%= w.shelfmark %> · <%= w.sequence.join(', ') %></p>
+<p><a href="<%= url('facsimile',w.id) %>"><%= w.label %></a><% if(w.shelfmark){ %>, <%= w.imageCredit %>, <%= w.shelfmark %>, <%= w.sequence.length>1?'ff.':'f.' %> <%= w.sequence.join('–') %><% }else{ %>, <%= w.imageCredit.split('), ').pop() %><% } %></p>
 <% }} %></main><%- include('partials/footer') %>

@@ -11,15 +11,15 @@
     <button id="analysis-toggle" type="button" class="wtab on" aria-pressed="true"><%= __('analysis') %> <span aria-hidden="true">ON</span></button>
   </nav>
   <% if(compare){ %>
-  <details class="filters"><summary><%= __('filters') %> · <span id="count"></span></summary>
+  <details class="filters"><summary><%= __('filters') %> (<span id="count"></span>)</summary>
     <div><% for(const g of ['all',...groups]){ %><button class="wtab" data-group="<%= g %>"><%= __(g) %></button><% } %></div>
     <div><% for(const w of sources){ %><label><input type="checkbox" checked data-source="<%= w.id %>"> <%= w.label %></label><% } %></div>
     <div><b><%= __('include') %></b>
     <% for(const c of ['text','orth','graphic','case','punct','abbr','space']){ %>
-      <label><input type="checkbox" data-cat="<%= c %>" <%= c==='space'?'':'checked' %>> <%= __(c) %></label><% } %></div>
+      <label><input type="checkbox" data-cat="<%= c %>" <%= ['text','orth','graphic'].includes(c)?'checked':'' %>> <%= __(c) %></label><% } %></div>
     <div><b><%= __('ignore') %></b>
     <% for(const c of ['uv','ij','lig','amp','hyphen','custom']){ %>
-      <label><input type="checkbox" data-ignore="<%= c %>"> <%= ({uv:'u/v',ij:'i/j',amp:'& / et'})[c]||__(c) %></label><% } %></div>
+      <label><input type="checkbox" data-ignore="<%= c %>" <%= ['uv','amp'].includes(c)?'checked':'' %>> <%= ({uv:'u/v',ij:'i/j',amp:'& / et'})[c]||__(c) %></label><% } %></div>
   </details>
   <% } %>
   <div class="<%= compare?'facs-grid':'lcols' %>">
@@ -44,7 +44,7 @@
       <div class="viewport" tabindex="0" aria-label="<%= sel.label %>">
       <% for(const [p,page] of Object.entries(sel.pages)){ %>
         <div class="page" data-page="<%= p %>">
-          <img src="<%= image+page.image %>" width="<%= page.width %>" height="<%= page.height %>" alt="<%= sel.label+' · '+p %>" draggable="false">
+          <img src="<%= image+page.image %>" width="<%= page.width %>" height="<%= page.height %>" alt="<%= sel.label+', '+p %>" draggable="false">
           <svg viewBox="0 0 <%= page.width %> <%= page.height %>">
            <% for(const z of page.zones){ %>
             <a href="#v<%= z.verse %>" aria-label="<%= z.role+' '+z.verse %>" data-v="<%= z.target %>" data-verse="<%= z.verse %>"><polygon id="<%= z.id %>" points="<%= z.points %>"/></a>
@@ -53,7 +53,7 @@
         </div>
       <% } %>
       </div>
-      <figcaption><%= sel.imageCredit+' '+sel.shelfmark %> · <span id="current"></span></figcaption>
+      <figcaption><%= [sel.imageCredit,sel.shelfmark].filter(Boolean).join(', ') %>, <span id="current"></span></figcaption>
     </figure>
     <% }else{ %><aside class="comm"><%= __('comment') %></aside><% } %>
   </div>

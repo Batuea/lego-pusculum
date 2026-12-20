@@ -7,7 +7,7 @@
   "read": "Confronta le fonti",
   "comment": "Commento filologico in preparazione.",
   "translation": "Traduzione verificata non disponibile.",
-  "method": "Trascrizioni diplomatiche TEI. I poligoni di eScriptorium sono collegati ai versi tramite tabelle CSV. Il confronto automatico per parole richiede revisione editoriale. Le stampe sono mostrate separatamente. Le glosse inglesi sono suggerimenti del glossario locale.",
+  "method": "Il confronto copre i primi 24 versi del secondo libro. Seleziona un verso per individuarlo nel facsimile o una parola sottolineata per confrontare le lezioni. Le trascrizioni in TEI sono collegate alle righe individuate in eScriptorium. La collazione automatica e le glosse inglesi sono provvisorie.",
   "credit": "Fonti e immagini",
   "filters": "Fonti e criteri di confronto",
   "all": "Tutte",
@@ -28,7 +28,7 @@
   "close": "Chiudi",
   "review": "Da verificare",
   "reviewed": "Verificato",
-  "suggest": "Glossario del progetto · suggerimento",
+  "suggest": "Glossa suggerita",
   "verse": "Verso",
   "page": "Pagina",
   "prev": "Precedente",
@@ -43,5 +43,12 @@
   "original": "Forme originali",
   "linked": "Luoghi collegati",
   "loading": "Caricamento…",
-  "group": "Confronto"
+  "group": "Confronto",
+  "prototype": "Prototipo di edizione digitale",
+  "adapted": "Interfaccia adattata da",
+  "basis": {
+    "context cue": "in base al contesto",
+    "glossary order": "prima voce del glossario",
+    "review": "da verificare"
+  }
 }

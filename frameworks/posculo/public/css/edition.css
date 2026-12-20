@@ -13,8 +13,8 @@ button:focus-visible,select:focus-visible,a:focus-visible {outline:2px solid var
 input {accent-color:var(--main)}
 .print-head,.print-head span,.marginal {display:block;text-align:left;white-space:pre-line}
 .print-head span + span::before {content:none}
-.red,.illuminated-initial,.ex,.expan {color:var(--accent)}
-.ex,.expan,.unclear,.marginal {font-style:italic}
+.red,.illuminated-initial,.show-expansions .ex,.show-expansions .expan {color:var(--accent)}
+.show-expansions .ex,.show-expansions .expan,.unclear,.marginal {font-style:italic}
 .illuminated-initial,.large-initial {font-size:1.55em;line-height:1}
 .marginal {font-size:.85em;margin:.2em 0 .45em auto;padding:0 6px;border-left:2px solid var(--tint)}
 .indented .vt {padding-left:1.5em}
