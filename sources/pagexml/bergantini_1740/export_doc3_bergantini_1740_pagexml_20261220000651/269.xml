@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"  standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+  <Metadata>
+	<Creator>escriptorium</Creator>
+	<Created>2026-12-19T23:51:35.107632+00:00</Created>
+        <LastChange>2026-12-20T00:01:10.235692+00:00</LastChange>
+  </Metadata>
+  <Page imageFilename="269.png" imageWidth="2224" imageHeight="3816">
+    <TextRegion id="eSc_textblock_4b344714"  custom="structure {type:text;}">
+      <Coords points="1545,212 1579,245 1579,311 1545,337 1386,337 1405,373 1511,381 1511,413 1422,457 1511,457 1530,424 1579,457 1537,498 1437,500 1511,602 1445,727 1562,754 1604,805 1613,896 1511,956 1689,1026 1689,2855 1672,2957 1686,3035 1596,3027 1539,3044 1655,3050 1312,3059 1250,3186 1149,3203 220,3220 152,3042 220,2940 228,2864 186,2611 228,2491 237,1831 220,1670 161,1619 237,1492 218,1388 192,1390 201,1447 178,1439 186,1356 218,1365 220,1322 178,1295 152,1185 161,1000 228,922 220,780 356,718 364,542 449,481 449,381 500,356 1361,356 1380,228 1409,212"/>
+      <TextLine id="eSc_line_4797adc0" custom="structure {type:default;}">
+        <Coords points="1492,213 1469,213 1457,225 1396,225 1396,286 1393,302 1549,314 1555,289 1555,225 1511,213 1492,213"/>
+        <Baseline points="1399,288 1556,292"/>
+        <TextEquiv>
+          <Unicode></Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_93aa4cf2" custom="structure {type:default;}">
+        <Coords points="512,486 1310,483 1314,461 1304,375 1078,387 1014,372 1011,372 1008,372 1005,372 964,387 909,365 906,365 903,365 900,365 846,387 773,365 769,365 766,365 763,365 715,387 664,365 661,365 658,365 655,365 566,387 512,368 512,464 512,486"/>
+        <Baseline points="513,466 1316,462"/>
+        <TextEquiv>
+          <Unicode></Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_6e4884f3" custom="structure {type:default;}">
+        <Coords points="365,639 365,655 1444,648 1447,636 1441,556 397,543 394,543 391,543 362,556 365,639"/>
+        <Baseline points="366,640 1448,636"/>
+        <TextEquiv>
+          <Unicode></Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_e1d70948" custom="structure {type:default;}">
+        <Coords points="244,855 241,871 1578,884 1584,861 1581,782 244,775 244,855"/>
+        <Baseline points="245,858 1587,864"/>
+        <TextEquiv>
+          <Unicode></Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_975c2ce1" custom="structure {type:default;}">
+        <Coords points="365,1081 365,1100 1660,1097 1664,1078 1657,1020 1329,1020 1279,998 1275,998 1272,998 1021,1017 362,1001 365,1081"/>
+        <Baseline points="368,1083 1666,1079"/>
+        <TextEquiv>
+          <Unicode></Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_af9ce283" custom="structure {type:default;}">
+        <Coords points="388,1081 381,1052 372,1043 372,1039 369,1039 365,1039 362,1039 165,1039 168,1186 168,1198 941,1192 944,1176 938,1132 690,1113 687,1113 684,1113 639,1132 572,1090 569,1090 566,1090 563,1090 559,1090 464,1132 410,1081 388,1081"/>
+        <Baseline points="171,1189 947,1178"/>
+        <TextEquiv>
+          <Unicode></Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_9fd9d537" custom="structure {type:default;}">
+        <Coords points="257,1272 254,1287 798,1310 801,1310 1180,1297 1189,1310 1193,1310 1193,1313 1196,1313 1199,1313 1202,1313 1664,1297 1667,1281 1664,1221 1498,1202 1495,1202 1294,1227 1110,1211 1107,1211 817,1224 684,1195 680,1195 677,1195 620,1217 521,1195 518,1195 515,1195 464,1221 426,1195 423,1195 419,1195 416,1195 413,1195 359,1211 283,1195 279,1195 276,1195 273,1195 273,1198 257,1214 257,1272"/>
+        <Baseline points="260,1274 1670,1282"/>
+        <TextEquiv>
+          <Unicode></Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_801c0de6" custom="structure {type:default;}">
+        <Coords points="353,1373 353,1392 668,1411 671,1411 674,1411 722,1396 855,1411 859,1411 1014,1396 1014,1373 1014,1322 712,1322 642,1300 639,1300 636,1300 474,1319 413,1300 410,1300 407,1300 404,1300 353,1319 353,1373"/>
+        <Baseline points="356,1375 1017,1375"/>
+        <TextEquiv>
+          <Unicode></Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_5bd4a85e" custom="structure {type:default;}">
+        <Coords points="251,1472 248,1497 260,1507 413,1510 639,1491 664,1510 808,1491 1030,1491 1049,1513 1062,1513 1104,1494 1129,1513 1275,1494 1664,1497 1670,1478 1670,1411 1587,1396 1565,1421 1294,1421 1237,1396 1224,1396 1209,1415 1037,1418 1002,1396 989,1396 925,1415 865,1392 852,1392 824,1415 769,1392 760,1392 715,1415 515,1415 286,1392 251,1408 251,1472"/>
+        <Baseline points="252,1475 1672,1479"/>
+        <TextEquiv>
+          <Unicode></Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_912c6d43" custom="structure {type:default;}">
+        <Coords points="359,1567 356,1586 1008,1593 1014,1570 1011,1516 359,1513 359,1567"/>
+        <Baseline points="360,1568 1017,1573"/>
+        <TextEquiv>
+          <Unicode></Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_9aacb4de" custom="structure {type:default;}">
+        <Coords points="238,1666 235,1685 1145,1707 1148,1710 1619,1710 1619,1707 1622,1707 1670,1688 1673,1669 1670,1615 1361,1615 1339,1593 1339,1590 1336,1590 1333,1590 1329,1590 1218,1612 1072,1612 1043,1590 1040,1590 1037,1590 954,1590 951,1590 948,1590 944,1590 916,1615 859,1615 836,1593 836,1590 833,1590 830,1590 827,1590 824,1590 750,1612 601,1590 598,1590 594,1590 518,1612 496,1593 496,1590 493,1590 489,1590 486,1590 483,1590 429,1605 238,1593 238,1666"/>
+        <Baseline points="239,1668 1674,1672"/>
+        <TextEquiv>
+          <Unicode></Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_9d431c00" custom="structure {type:default;}">
+        <Coords points="362,1764 359,1780 862,1787 868,1768 865,1710 435,1691 432,1691 362,1704 362,1764"/>
+        <Baseline points="364,1765 869,1770"/>
+        <TextEquiv>
+          <Unicode></Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_0a57c571" custom="structure {type:default;}">
+        <Coords points="251,1866 251,1898 1670,1898 1670,1866 1670,1815 1543,1790 1539,1790 1536,1790 1476,1815 1132,1815 1008,1790 1005,1790 1002,1790 913,1815 760,1815 738,1793 738,1790 734,1790 731,1790 728,1790 633,1812 566,1790 563,1790 559,1790 251,1793 251,1866"/>
+        <Baseline points="252,1869 1672,1869"/>
+        <TextEquiv>
+          <Unicode></Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_eb2b421e" custom="structure {type:default;}">
+        <Coords points="353,1958 349,1977 1180,1981 1186,1962 1183,1898 353,1892 353,1958"/>
+        <Baseline points="354,1961 1187,1965"/>
+        <TextEquiv>
+          <Unicode></Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_7246c536" custom="structure {type:default;}">
+        <Coords points="244,2060 241,2076 1673,2082 1679,2067 1676,2003 1466,2003 1422,1977 1412,1977 1361,2003 1310,2003 1288,1981 1288,1977 1275,1977 1228,2000 1177,1977 1094,1977 1094,1981 1072,2000 1002,1977 992,1977 951,1993 935,1974 709,1997 680,1974 668,1974 604,2000 528,2000 505,1974 493,1974 445,1997 349,1997 330,1974 321,1974 244,1984 244,2060"/>
+        <Baseline points="248,2062 1683,2067"/>
+        <TextEquiv>
+          <Unicode></Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_7f697575" custom="structure {type:default;}">
+        <Coords points="362,2159 362,2175 808,2194 811,2159 811,2101 687,2079 684,2079 680,2079 639,2098 598,2079 594,2079 591,2079 588,2079 505,2098 410,2079 407,2079 404,2079 362,2098 362,2159"/>
+        <Baseline points="364,2160 812,2160"/>
+        <TextEquiv>
+          <Unicode></Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_17c2f2b6" custom="structure {type:default;}">
+        <Coords points="241,2267 241,2280 1406,2292 1409,2292 1412,2292 1415,2292 1415,2289 1428,2280 1447,2292 1450,2292 1454,2292 1457,2292 1673,2273 1676,2260 1670,2200 1489,2175 1485,2175 1482,2175 1479,2175 1444,2203 1355,2203 1304,2175 1301,2175 1298,2175 1294,2175 1221,2200 964,2200 929,2178 925,2178 922,2178 919,2178 916,2178 839,2197 728,2178 725,2178 722,2178 671,2203 372,2178 369,2178 365,2178 362,2178 362,2181 343,2200 292,2178 289,2178 286,2178 283,2178 238,2200 241,2267"/>
+        <Baseline points="243,2268 1679,2262"/>
+        <TextEquiv>
+          <Unicode></Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_831509db" custom="structure {type:default;}">
+        <Coords points="362,2356 362,2381 381,2397 384,2397 388,2397 391,2397 524,2378 719,2397 722,2397 960,2378 960,2356 960,2302 699,2283 696,2283 620,2299 559,2283 556,2283 553,2283 550,2283 547,2283 547,2286 531,2302 362,2302 362,2356"/>
+        <Baseline points="364,2357 964,2357"/>
+        <TextEquiv>
+          <Unicode></Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_311874f7" custom="structure {type:default;}">
+        <Coords points="260,2458 260,2474 750,2493 760,2493 760,2489 776,2477 1193,2489 1355,2474 1454,2489 1517,2474 1616,2489 1670,2470 1664,2400 1495,2400 1469,2375 1469,2372 1374,2372 1374,2375 1349,2397 1244,2394 1221,2372 1056,2397 1005,2372 999,2372 792,2400 594,2397 553,2375 378,2394 260,2375 260,2378 257,2378 260,2458"/>
+        <Baseline points="262,2459 1672,2454"/>
+        <TextEquiv>
+          <Unicode></Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_1be4fee0" custom="structure {type:default;}">
+        <Coords points="353,2550 349,2569 820,2572 827,2553 824,2499 353,2496 353,2550"/>
+        <Baseline points="356,2552 828,2556"/>
+        <TextEquiv>
+          <Unicode></Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_d9a4782b" custom="structure {type:default;}">
+        <Coords points="241,2652 238,2674 248,2683 248,2687 251,2687 254,2687 257,2687 1657,2683 1660,2658 1660,2601 1294,2601 1266,2575 1263,2575 1259,2575 1154,2575 1151,2575 1148,2575 1145,2575 1145,2578 1123,2598 944,2598 897,2572 894,2572 890,2572 776,2594 719,2572 715,2572 712,2572 709,2572 642,2594 572,2572 569,2572 566,2572 563,2572 477,2598 391,2598 356,2572 353,2572 349,2572 346,2572 241,2585 241,2652"/>
+        <Baseline points="243,2654 1664,2660"/>
+        <TextEquiv>
+          <Unicode></Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_26fa3038" custom="structure {type:default;}">
+        <Coords points="353,2744 349,2760 413,2779 416,2779 419,2779 642,2766 712,2785 715,2785 719,2785 995,2766 999,2750 999,2693 948,2668 944,2668 941,2668 824,2690 617,2690 569,2664 566,2664 563,2664 353,2683 353,2744"/>
+        <Baseline points="356,2747 1000,2751"/>
+        <TextEquiv>
+          <Unicode></Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_071ea308" custom="structure {type:default;}">
+        <Coords points="241,2839 238,2858 330,2881 334,2881 1664,2874 1667,2852 1667,2795 1403,2795 1317,2769 1314,2769 1310,2769 1135,2788 957,2766 954,2766 951,2766 948,2766 916,2788 620,2788 585,2763 582,2763 579,2763 575,2763 241,2776 241,2839"/>
+        <Baseline points="243,2842 1670,2853"/>
+        <TextEquiv>
+          <Unicode></Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_bf729c2f" custom="structure {type:default;}">
+        <Coords points="792,2941 792,2960 941,2960 941,2941 941,2874 792,2874 792,2941"/>
+        <Baseline points="795,2944 943,2944"/>
+        <TextEquiv>
+          <Unicode></Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_c8bad6c5" custom="structure {type:default;}">
+        <Coords points="1438,2944 1438,2992 1571,2963 1571,2941 1562,2893 1434,2893 1438,2944"/>
+        <Baseline points="1441,2946 1573,2942"/>
+        <TextEquiv>
+          <Unicode></Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_bcc38e05" custom="structure {type:default;}">
+        <Coords points="238,3180 238,3199 378,3202 381,3202 384,3202 388,3202 388,3199 413,3173 1240,3170 1240,3145 1237,3087 1148,3059 1145,3059 1142,3059 1139,3059 1135,3059 1091,3087 1002,3062 999,3062 995,3062 992,3062 989,3062 989,3065 967,3084 938,3065 935,3065 932,3065 929,3065 779,3090 754,3071 754,3068 750,3068 747,3068 690,3068 687,3068 684,3068 604,3097 521,3071 518,3071 515,3071 439,3075 435,3075 432,3075 432,3078 407,3103 235,3103 238,3180"/>
+        <Baseline points="241,3182 532,3154 1244,3146"/>
+        <TextEquiv>
+          <Unicode></Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_a8d485d5"  custom="structure {type:text;}">
+      <Coords points="1369,3637 1395,3695 1267,3746 998,3703 1115,3637"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_ee606c60"  custom="structure {type:HeadingZone;}">
+      <Coords points="321,339 174,937 1613,943 1613,339"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_e049e417"  custom="structure {type:text;}">
+      <Coords points="6,3042 0,3042 0,2993 4,2993"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_1f46e2a1"  custom="structure {type:text;}">
+      <Coords points="1284,3813 1100,3805 1125,3790 1199,3782"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_4493bc09"  custom="structure {type:DropCapitalZone;}">
+      <Coords points="122,937 122,1232 437,1232 437,937"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_76132258"  custom="structure {type:QuireMarksZone;}">
+      <Coords points="129,2884 129,3032 1196,3000 1200,2902"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_d6025d9a"  custom="structure {type:NumberingZone;}">
+      <Coords points="1292,127 1292,377 1678,377 1678,127"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_29ac9acb"  custom="structure {type:FootnoteZone;}">
+      <Coords points="116,3045 116,3546 951,3546 1652,3546 1652,3045"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_38d7f743"  custom="structure {type:CatchwordZone;}">
+      <Coords points="1741,2877 1741,3013 1359,3013 1359,2877"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_500b3ea7"  custom="structure {type:text;}">
+      <Coords points="269,413 237,413 237,398 258,381"/>
+    </TextRegion>
+  </Page>
+</PcGts>

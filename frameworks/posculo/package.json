@@ -1,0 +1,27 @@
+{
+  "name": "legoposculum",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Constantinopoleos II.1\u201324",
+  "main": "app/app.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node app/server.js",
+    "dev": "node app/server.js",
+    "test": "bash pipeline/build.sh test && node --test app/tests/*.test.js",
+    "build:data": "bash pipeline/build.sh",
+    "export": "node pipeline/export.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "ejs": "^3.1.10",
+    "express": "^4.22.3",
+    "i18n": "^0.15.4"
+  },
+  "devDependencies": {
+    "supertest": "^7.3.0"
+  }
+}

@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Constantinopoleos: Ellissen 1857 Edition Transcription</title>
+            <author>Ubertino Posculo</author>
+            <respStmt>
+               <resp>Transcription and TEI encoding</resp>
+               <name>Batu Atlamaz</name>
+            </respStmt>
+         </titleStmt>
+         <editionStmt>
+            <edition n="0.1">Digital scholarly edition prototype</edition>
+         </editionStmt>
+         <publicationStmt>
+            <p>Unpublished research prototype, 2026.</p>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl xml:id="ellissen1857">
+               <author>Ubertino Posculo</author>
+               <title>Constantinopoleos</title>
+               <editor>Adolf Ellissen</editor>
+               <date when="1857">1857</date>
+               <biblScope unit="page">27</biblScope>
+            </bibl>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <projectDesc>
+            <p>Posculo is a digital scholarly edition project dedicated to Ubertino Posculo's Constantinopoleos.</p>
+            <p>The prototype covers Book II, verses 1–24, corresponding to page 27 of the 1857 Ellissen edition.</p>
+         </projectDesc>
+         <editorialDecl>
+            <p>The transcription aims to preserve the orthography, punctuation and capitalization of the printed edition. Physical line breaks and metrical verses are distinguished to facilitate text-facsimile alignment. Printed page boundaries and significant typographical features, including indentation, are recorded.</p>
+         </editorialDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="la">Latin</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+         <change when="2026-12-18">Initial creation of the Ellissen 1857 transcription document, including the printed heading and verse indentation.</change>
+      </revisionDesc>
+   </teiHeader>
+   <text xml:lang="la">
+      <body>
+         <div type="book" n="2" xml:id="ellissen1857-b2">
+            <pb n="27" xml:id="ellissen1857-p27"/>
+            <head xml:id="ellissen1857-b2-head001">Constantinopoleos l. II</head>
+            <l n="1" xml:id="ellissen1857-b2-v001">Maximus interea mundi pater, omnia parent</l>
+            <l n="2" xml:id="ellissen1857-b2-v002">Cui, coelum, terras, terrasque obeuntia magna</l>
+            <l n="3" xml:id="ellissen1857-b2-v003">Aequora qui fecit; qui certo et numine torquet:</l>
+            <l n="4" xml:id="ellissen1857-b2-v004">Haud ultra est rabiem passus procedere tantam</l>
+            <l n="5" xml:id="ellissen1857-b2-v005">Impune ad quaestum; nam dum rex improbus omni</l>
+            <l n="6" xml:id="ellissen1857-b2-v006">Fraude refert fidei mysteria, dumque timeri</l>
+            <l n="7" xml:id="ellissen1857-b2-v007">A Teucro simulans quaerit; ridetque benignum</l>
+            <l n="8" xml:id="ellissen1857-b2-v008">Pontificem, cruda rapitur sub tartara morte.</l>
+            <l n="9" xml:id="ellissen1857-b2-v009" rend="indented">Haeresis et princeps Marcus manifesta rependit</l>
+            <l n="10" xml:id="ellissen1857-b2-v010">Supplicia, exemplum cunctis, nam putrida vivus</l>
+            <l n="11" xml:id="ellissen1857-b2-v011">Pectore concepta ut mendacia fuderat olim</l>
+            <l n="12" xml:id="ellissen1857-b2-v012">Foeda, nefasque omne tetro eructaverat ore;</l>
+            <l n="13" xml:id="ellissen1857-b2-v013">Sic moriens, quibus ora suus defluxus ad una</l>
+            <l n="14" xml:id="ellissen1857-b2-v014">Ventris erat corrupta vomit per pectus anhelum</l>
+            <l n="15" xml:id="ellissen1857-b2-v015">Mansa, et sic stomachi tetro internectus odore est.</l>
+            <l n="16" xml:id="ellissen1857-b2-v016">O vere immemores graji, o virtutis inanes!</l>
+            <l n="17" xml:id="ellissen1857-b2-v017">Non igitur clarum vobis pro crimine poenam</l>
+            <l n="18" xml:id="ellissen1857-b2-v018">Infando hanc habuisse fuit; non terruit et te</l>
+            <l n="19" xml:id="ellissen1857-b2-v019">Constantina polis genus hoc dum videras horrens</l>
+            <l n="20" xml:id="ellissen1857-b2-v020">Mortis inauditae. Christi infensissimus hostis</l>
+            <l n="21" xml:id="ellissen1857-b2-v021">Impius, et pestis mundi, mysteria contra</l>
+            <l n="22" xml:id="ellissen1857-b2-v022">Crimina commentus fidei, dum perstat, et acri</l>
+            <l n="23" xml:id="ellissen1857-b2-v023">Audacique nimis verbo convellere certat</l>
+            <l n="24" xml:id="ellissen1857-b2-v024">Arius fundata dei incommota potenti</l>
+         </div>
+      </body>
+   </text>
+</TEI>

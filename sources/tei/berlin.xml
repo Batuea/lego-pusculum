@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Constantinopoleos: Berlin Ms. lat. qu. 542 Manuscript Transcription</title>
+            <author>Ubertino Posculo</author>
+            <respStmt>
+               <resp>Semi-diplomatic transcription and TEI encoding</resp>
+               <name>Batu Atlamaz</name>
+            </respStmt>
+         </titleStmt>
+         
+         <editionStmt>
+            <edition n="0.1">Digital scholarly edition prototype</edition>
+         </editionStmt>
+         
+         <publicationStmt>
+            <p>Unpublished research prototype, 2026.</p>
+         </publicationStmt>
+         
+         <sourceDesc>
+            <msDesc xml:id="berlin542">
+               <msIdentifier>
+                  <country>Germany</country>
+                  <settlement>Berlin</settlement>
+                  <repository>Staatsbibliothek zu Berlin</repository>
+                  <idno>Ms. lat. qu. 542</idno>
+               </msIdentifier>
+               
+               <msContents>
+                  <msItem>
+                     <locus from="10r" to="10v">10r–10v</locus>
+                     <author>Ubertino Posculo</author>
+                     <title>Constantinopoleos</title>
+                     <textLang mainLang="la">Latin</textLang>
+                  </msItem>
+               </msContents>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      
+      <encodingDesc>
+         <projectDesc>
+            <p>Posculo is a digital scholarly edition project 
+               dedicated to Ubertino Posculo's Constantinopoleos.</p>
+            <p>The prototype covers Book II, verses 1–24,
+               corresponding to folios 10r–10v of the Berlin
+               manuscript Ms. lat. qu. 542.</p>
+         </projectDesc>
+         
+         <editorialDecl>
+            <p>Semi-diplomatic transcription preserving scribal
+               orthography, punctuation, capitalization, marginalia,
+               additions and deletions. Editorial expansions of
+               abbreviations are marked using ex. Physical line
+               breaks and metrical verses are distinguished to
+               facilitate text-facsimile alignment.</p>
+         </editorialDecl>
+      </encodingDesc>
+      
+      <profileDesc>
+         <langUsage>
+            <language ident="la">Latin</language>
+         </langUsage>
+      </profileDesc>
+      
+      <revisionDesc>
+         <change when="2026-12-17">Initial creation of the Berlin 542 transcription document.</change>
+         <change when="2026-12-18">Updated manuscript metadata, witness-specific identifiers and folio boundaries.</change>
+      </revisionDesc>
+   </teiHeader>
+   
+   <text xml:lang="la">
+      <body>
+         <div type="book" n="2" xml:id="berlin542-b2">
+            
+            <pb n="10r" xml:id="berlin542-p10r"/>
+            
+            <head rend="red">Incipit liber secundus Constantinopoleos </head>
+            
+            <l n="1" xml:id="berlin542-b2-v001"><lb n="1" xml:id="berlin542-b2-pl001"/><hi rend="illuminated-initial">M</hi>aximus interea mundi pater, omnia parent</l>
+            
+            <l n="2" xml:id="berlin542-b2-v002"><lb n="2" xml:id="berlin542-b2-pl002"/>Cui celum, terras, terramque obeuntia magna.</l>
+            
+            <l n="3" xml:id="berlin542-b2-v003"><lb n="3" xml:id="berlin542-b2-pl003"/>Aequora qui fecit, qui certo et numine torquet</l>
+            
+            <l n="4" xml:id="berlin542-b2-v004"><lb n="4" xml:id="berlin542-b2-pl004"/>Haud ultra est rabiem passus procedere tantam</l>
+            
+            <l n="5" xml:id="berlin542-b2-v005"><lb n="5" xml:id="berlin542-b2-pl005"/>Impune ad questum; nam dum rex improbus omni</l>
+            
+            <l n="6" xml:id="berlin542-b2-v006"><lb n="6" xml:id="berlin542-b2-pl006"/>Fraude refert fidei misteria dumque timeri</l>
+            
+            <l n="7" xml:id="berlin542-b2-v007"><lb n="7" xml:id="berlin542-b2-pl007"/>A teucro simulas querit, ridetque benignum</l>
+            
+            <l n="8" xml:id="berlin542-b2-v008"><lb n="8" xml:id="berlin542-b2-pl008"/>Pontificem, cruda rapitur sub tartara morte <note xml:id="berlin542-b2-note001" place="margin-right" rend="red">Mors Ioannis <lb/>Imparatoris</note></l>
+            
+            <l n="9" xml:id="berlin542-b2-v009"><lb n="9" xml:id="berlin542-b2-pl009"/>Aeresis et princeps marcus manifesta rependit</l>
+            
+            <l n="10" xml:id="berlin542-b2-v010"><lb n="10" xml:id="berlin542-b2-pl010"/>Supplitia exemplum cunctis nam putrida uiuus</l>
+            
+            <pb n="10v" xml:id="berlin542-p10v"/>
+            
+            <l n="11" xml:id="berlin542-b2-v011"><lb n="11" xml:id="berlin542-b2-pl011"/>Pectore concepta ut mendatia fuderat olim</l>
+            
+            <l n="12" xml:id="berlin542-b2-v012"><lb n="12" xml:id="berlin542-b2-pl012"/>Foeda, nephasque omne tetro eructauerat ore;</l>
+            
+            <l n="13" xml:id="berlin542-b2-v013"><lb n="13" xml:id="berlin542-b2-pl013"/>Sic moriens quibus ora suus defluxus adima</l>
+            
+            <l n="14" xml:id="berlin542-b2-v014"><lb n="14" xml:id="berlin542-b2-pl014"/>Ventris erat corupta uomit per pectus anhelum</l>
+            
+            <l n="15" xml:id="berlin542-b2-v015"><lb n="15" xml:id="berlin542-b2-pl015"/>Mansa, et sic stomaci tetro internectus odore est.</l>
+            
+            <l n="16" xml:id="berlin542-b2-v016"><lb n="16" xml:id="berlin542-b2-pl016"/>O ueri immemores graii, o uirtutis inannes!</l>
+            
+            <l n="17" xml:id="berlin542-b2-v017"><lb n="17" xml:id="berlin542-b2-pl017"/>Pectora non clarum uobis pro crine poenam</l>
+            
+            <l n="18" xml:id="berlin542-b2-v018"><lb n="18" xml:id="berlin542-b2-pl018"/>Infando hunc h<ex>ab</ex>uisse fuit; non terruit hoc te</l>
+            
+            <l n="19" xml:id="berlin542-b2-v019"><lb n="19" xml:id="berlin542-b2-pl019"/>Constantinapolis genus hoc dum uideris horrens</l>
+            
+            <l n="20" xml:id="berlin542-b2-v020"><lb n="20" xml:id="berlin542-b2-pl020"/>Mortis inaudite. <hi rend="red initial">C</hi>hristi infensissimus hostis <note xml:id="berlin542-b2-note002" place="margin-left" rend="red">Mors Arij<lb/>heretici</note></l>
+            
+            <l n="21" xml:id="berlin542-b2-v021"><lb n="21" xml:id="berlin542-b2-pl021"/>Arrius et pestis mundi, misteria contra</l>
+            
+            <l n="22" xml:id="berlin542-b2-v022"><lb n="22" xml:id="berlin542-b2-pl022"/>Crimina commentans, fidei dum perstat, et acri</l>
+            
+            <l n="23" xml:id="berlin542-b2-v023"><lb n="23" xml:id="berlin542-b2-pl023"/>Audacique nimis uerbo convellere certat</l>
+            
+            <l n="24" xml:id="berlin542-b2-v024"><lb n="24" xml:id="berlin542-b2-pl024"/>Impius fundata dei incommota potenti</l>
+            
+         </div>
+      </body>
+   </text>
+</TEI>

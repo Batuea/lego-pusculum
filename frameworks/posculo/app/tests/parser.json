@@ -1,0 +1,368 @@
+{
+  "Maximus": {
+    "surface": "Maximus",
+    "lookup": "maximus",
+    "enclitic": null,
+    "enclitic_meaning": null,
+    "suggested_meaning": "greatest",
+    "lemma": "magnus",
+    "logeion": "https://logeion.uchicago.edu/magnus",
+    "basis": "glossary order",
+    "candidates": [
+      {
+        "lemma": "magnus",
+        "morphology": "superlative nom m sg",
+        "meaning": "greatest",
+        "matched_cues": [],
+        "logeion": "https://logeion.uchicago.edu/magnus"
+      }
+    ]
+  },
+  "interea": {
+    "surface": "interea",
+    "lookup": "interea",
+    "enclitic": null,
+    "enclitic_meaning": null,
+    "suggested_meaning": "meanwhile",
+    "lemma": "interea",
+    "logeion": "https://logeion.uchicago.edu/interea",
+    "basis": "glossary order",
+    "candidates": [
+      {
+        "lemma": "interea",
+        "morphology": "adv",
+        "meaning": "meanwhile",
+        "matched_cues": [],
+        "logeion": "https://logeion.uchicago.edu/interea"
+      }
+    ]
+  },
+  "mundi": {
+    "surface": "mundi",
+    "lookup": "mundi",
+    "enclitic": null,
+    "enclitic_meaning": null,
+    "suggested_meaning": "of the world",
+    "lemma": "mundus",
+    "logeion": "https://logeion.uchicago.edu/mundus",
+    "basis": "glossary order",
+    "candidates": [
+      {
+        "lemma": "mundus",
+        "morphology": "gen m sg",
+        "meaning": "of the world",
+        "matched_cues": [],
+        "logeion": "https://logeion.uchicago.edu/mundus"
+      }
+    ]
+  },
+  "parent": {
+    "surface": "parent",
+    "lookup": "parent",
+    "enclitic": null,
+    "enclitic_meaning": null,
+    "suggested_meaning": "they obey",
+    "lemma": "pareo",
+    "logeion": "https://logeion.uchicago.edu/pareo",
+    "basis": "context cue",
+    "candidates": [
+      {
+        "lemma": "pareo",
+        "morphology": "pres ind active 3pl",
+        "meaning": "they obey",
+        "matched_cues": [
+          "omnia"
+        ],
+        "logeion": "https://logeion.uchicago.edu/pareo"
+      },
+      {
+        "lemma": "paro",
+        "morphology": "pres subj active 3pl",
+        "meaning": "they may prepare",
+        "matched_cues": [],
+        "logeion": "https://logeion.uchicago.edu/paro"
+      }
+    ]
+  },
+  "Aequora": {
+    "surface": "Aequora",
+    "lookup": "aequora",
+    "enclitic": null,
+    "enclitic_meaning": null,
+    "suggested_meaning": "seas",
+    "lemma": "aequor",
+    "logeion": "https://logeion.uchicago.edu/aequor",
+    "basis": "glossary order",
+    "candidates": [
+      {
+        "lemma": "aequor",
+        "morphology": "nom/acc n pl",
+        "meaning": "seas",
+        "matched_cues": [],
+        "logeion": "https://logeion.uchicago.edu/aequor"
+      },
+      {
+        "lemma": "aequor",
+        "morphology": "nom/acc n pl",
+        "meaning": "level surfaces",
+        "matched_cues": [],
+        "logeion": "https://logeion.uchicago.edu/aequor"
+      }
+    ]
+  },
+  "Pontificem": {
+    "surface": "Pontificem",
+    "lookup": "pontificem",
+    "enclitic": null,
+    "enclitic_meaning": null,
+    "suggested_meaning": "pontiff",
+    "lemma": "pontifex",
+    "logeion": "https://logeion.uchicago.edu/pontifex",
+    "basis": "glossary order",
+    "candidates": [
+      {
+        "lemma": "pontifex",
+        "morphology": "acc m sg",
+        "meaning": "pontiff",
+        "matched_cues": [],
+        "logeion": "https://logeion.uchicago.edu/pontifex"
+      }
+    ]
+  },
+  "commentus": {
+    "surface": "commentus",
+    "lookup": "commentus",
+    "enclitic": null,
+    "enclitic_meaning": null,
+    "suggested_meaning": "having fabricated",
+    "lemma": "comminiscor",
+    "logeion": "https://logeion.uchicago.edu/comminiscor",
+    "basis": "glossary order",
+    "candidates": [
+      {
+        "lemma": "comminiscor",
+        "morphology": "perfect participle deponent nom m sg",
+        "meaning": "having fabricated",
+        "matched_cues": [],
+        "logeion": "https://logeion.uchicago.edu/comminiscor"
+      },
+      {
+        "lemma": "comminiscor",
+        "morphology": "perfect participle deponent nom m sg",
+        "meaning": "having devised",
+        "matched_cues": [],
+        "logeion": "https://logeion.uchicago.edu/comminiscor"
+      },
+      {
+        "lemma": "commentus",
+        "morphology": "adj nom m sg",
+        "meaning": "invented",
+        "matched_cues": [],
+        "logeion": "https://logeion.uchicago.edu/commentus"
+      }
+    ]
+  },
+  "commentans": {
+    "surface": "commentans",
+    "lookup": "commentans",
+    "enclitic": null,
+    "enclitic_meaning": null,
+    "suggested_meaning": "devising",
+    "lemma": "commentor",
+    "logeion": "https://logeion.uchicago.edu/commentor",
+    "basis": "glossary order",
+    "candidates": [
+      {
+        "lemma": "commentor",
+        "morphology": "pres participle nom m sg",
+        "meaning": "devising",
+        "matched_cues": [],
+        "logeion": "https://logeion.uchicago.edu/commentor"
+      },
+      {
+        "lemma": "commentor",
+        "morphology": "pres participle nom m sg",
+        "meaning": "reflecting on",
+        "matched_cues": [],
+        "logeion": "https://logeion.uchicago.edu/commentor"
+      }
+    ]
+  },
+  "Arrius": {
+    "surface": "Arrius",
+    "lookup": "arrius",
+    "enclitic": null,
+    "enclitic_meaning": null,
+    "suggested_meaning": "Arius",
+    "lemma": "Arius",
+    "logeion": "https://logeion.uchicago.edu/Arius",
+    "basis": "glossary order",
+    "candidates": [
+      {
+        "lemma": "Arius",
+        "morphology": "nom m sg",
+        "meaning": "Arius",
+        "matched_cues": [],
+        "logeion": "https://logeion.uchicago.edu/Arius"
+      }
+    ]
+  },
+  "Arius": {
+    "surface": "Arius",
+    "lookup": "arius",
+    "enclitic": null,
+    "enclitic_meaning": null,
+    "suggested_meaning": "Arius",
+    "lemma": "Arius",
+    "logeion": "https://logeion.uchicago.edu/Arius",
+    "basis": "glossary order",
+    "candidates": [
+      {
+        "lemma": "Arius",
+        "morphology": "nom m sg",
+        "meaning": "Arius",
+        "matched_cues": [],
+        "logeion": "https://logeion.uchicago.edu/Arius"
+      }
+    ]
+  },
+  "Impius": {
+    "surface": "Impius",
+    "lookup": "impius",
+    "enclitic": null,
+    "enclitic_meaning": null,
+    "suggested_meaning": "impious",
+    "lemma": "impius",
+    "logeion": "https://logeion.uchicago.edu/impius",
+    "basis": "glossary order",
+    "candidates": [
+      {
+        "lemma": "impius",
+        "morphology": "adj nom m sg",
+        "meaning": "impious",
+        "matched_cues": [],
+        "logeion": "https://logeion.uchicago.edu/impius"
+      }
+    ]
+  },
+  "fundata": {
+    "surface": "fundata",
+    "lookup": "fundata",
+    "enclitic": null,
+    "enclitic_meaning": null,
+    "suggested_meaning": "things established",
+    "lemma": "fundo",
+    "logeion": "https://logeion.uchicago.edu/fundo",
+    "basis": "glossary order",
+    "candidates": [
+      {
+        "lemma": "fundo",
+        "morphology": "perfect passive participle nom/acc n pl",
+        "meaning": "things established",
+        "matched_cues": [],
+        "logeion": "https://logeion.uchicago.edu/fundo"
+      },
+      {
+        "lemma": "fundo",
+        "morphology": "perfect passive participle nom/acc n pl",
+        "meaning": "founded",
+        "matched_cues": [],
+        "logeion": "https://logeion.uchicago.edu/fundo"
+      }
+    ]
+  },
+  "potenti": {
+    "surface": "potenti",
+    "lookup": "potenti",
+    "enclitic": null,
+    "enclitic_meaning": null,
+    "suggested_meaning": "mighty",
+    "lemma": "potens",
+    "logeion": "https://logeion.uchicago.edu/potens",
+    "basis": "glossary order",
+    "candidates": [
+      {
+        "lemma": "potens",
+        "morphology": "adj dat/abl sg",
+        "meaning": "mighty",
+        "matched_cues": [],
+        "logeion": "https://logeion.uchicago.edu/potens"
+      }
+    ]
+  },
+  "uiuus": {
+    "surface": "uiuus",
+    "lookup": "vivus",
+    "enclitic": null,
+    "enclitic_meaning": null,
+    "suggested_meaning": "alive",
+    "lemma": "vivus",
+    "logeion": "https://logeion.uchicago.edu/vivus",
+    "basis": "glossary order",
+    "candidates": [
+      {
+        "lemma": "vivus",
+        "morphology": "adj nom m sg",
+        "meaning": "alive",
+        "matched_cues": [],
+        "logeion": "https://logeion.uchicago.edu/vivus"
+      }
+    ]
+  },
+  "habuisse": {
+    "surface": "habuisse",
+    "lookup": "habuisse",
+    "enclitic": null,
+    "enclitic_meaning": null,
+    "suggested_meaning": "to have had",
+    "lemma": "habeo",
+    "logeion": "https://logeion.uchicago.edu/habeo",
+    "basis": "glossary order",
+    "candidates": [
+      {
+        "lemma": "habeo",
+        "morphology": "perfect active infinitive",
+        "meaning": "to have had",
+        "matched_cues": [],
+        "logeion": "https://logeion.uchicago.edu/habeo"
+      },
+      {
+        "lemma": "habeo",
+        "morphology": "perfect active infinitive",
+        "meaning": "to have suffered",
+        "matched_cues": [],
+        "logeion": "https://logeion.uchicago.edu/habeo"
+      }
+    ]
+  },
+  "simulas": {
+    "surface": "simulas",
+    "lookup": "simulas",
+    "enclitic": null,
+    "enclitic_meaning": null,
+    "suggested_meaning": null,
+    "lemma": "simulo",
+    "logeion": "https://logeion.uchicago.edu/simulo",
+    "basis": "review",
+    "candidates": [
+      {
+        "lemma": "simulo",
+        "morphology": "pres ind active 2sg",
+        "meaning": "you pretend",
+        "matched_cues": [],
+        "logeion": "https://logeion.uchicago.edu/simulo"
+      }
+    ]
+  },
+  "xxxzzz": {
+    "surface": "xxxzzz",
+    "lookup": null,
+    "enclitic": null,
+    "enclitic_meaning": null,
+    "suggested_meaning": null,
+    "lemma": null,
+    "logeion": "https://logeion.uchicago.edu/xxxzzz",
+    "basis": "review",
+    "candidates": []
+  }
+}

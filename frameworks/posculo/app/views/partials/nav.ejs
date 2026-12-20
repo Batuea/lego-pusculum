@@ -1,0 +1,14 @@
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="<%= url('home') %>">Lego Pusculum</a>
+    <nav class="links" aria-label="<%= __('nav.label') %>">
+      <a href="<%= leggoHref %>" class="<%= path.startsWith('/leggo') ? 'on' : '' %>">Leggo</a>
+      <a href="<%= confrontoHref %>" class="<%= path.startsWith('/confronto') ? 'on' : '' %>">Confronto</a>
+      <a href="<%= traducoHref %>" class="<%= path.startsWith('/traduco') ? 'on' : '' %>">Traduco</a>
+      <a href="<%= url('progetto') %>" class="<%= path.startsWith('/progetto') ? 'on' : '' %>"><%= __('nav.progetto') %></a>
+    </nav>
+    <div class="lang">
+      <% const other = lang === 'it' ? 'en' : 'it'; %><a href="<%= asset ? url(view,sel.id,other) : '/lang/'+other+'?next='+encodeURIComponent(url(view)) %>" lang="<%= other %>"><%= other.toUpperCase() %></a>
+    </div>
+  </div>
+</header>

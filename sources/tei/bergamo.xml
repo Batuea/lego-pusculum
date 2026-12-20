@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Constantinopoleos: Bergamo Manuscript Transcription</title>
+            <author>Ubertino Posculo</author>
+            <respStmt>
+               <resp>Diplomatic transcription and TEI encoding</resp>
+               <name>Batu Atlamaz</name>
+            </respStmt>
+         </titleStmt>
+         
+         <editionStmt>
+            <edition n="0.1">Digital scholarly edition prototype</edition>
+         </editionStmt>
+         
+         <publicationStmt>
+            <p>Unpublished research prototype, 2026.</p>
+         </publicationStmt>
+         
+         <sourceDesc>
+            <msDesc xml:id="bergamo">
+               <msIdentifier>
+                  <country>Italy</country>
+                  <settlement>Bergamo</settlement>
+                  <repository>Biblioteca Civica Angelo Mai</repository>
+                  <idno>MA 516</idno>
+                  <altIdentifier>
+                     <idno>Γ V 21</idno>
+                  </altIdentifier>
+               </msIdentifier>
+               
+               <msContents>
+                  <msItem>
+                     <author>Ubertino Posculo</author>
+                     <title>Constantinopoleos</title>
+                     <textLang mainLang="la">Latin</textLang>
+                  </msItem>
+               </msContents>
+               
+               <additional>
+                  <surrogates>
+                     <bibl>
+                        <title>Digital facsimile of MA 516</title>
+                        <ref type="IIIF" target="https://bibliotecamai.jarvis.memooria.org/meta/iiif/2dbdca40-dc9e-4d56-b960-90557a0e9c4a/manifest"/>
+                     </bibl>
+                  </surrogates>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      
+      <encodingDesc>
+         <projectDesc>
+            <p>Posculo is a digital scholarly edition project 
+               dedicated to Ubertino Posculo's Constantinopoleos.</p>
+            <p>The prototype covers Book II, verses 1–24, 
+               corresponding to folio 10r of the Bergamo manuscript.</p>
+         </projectDesc>
+         
+         <editorialDecl>
+            <p>Diplomatic transcription preserving scribal 
+               orthography, punctuation, abbreviations, 
+               additions and deletions. Abbreviations and 
+               their expansions are encoded separately. 
+               Physical line breaks and metrical verses 
+               are distinguished to facilitate 
+               text-facsimile alignment.</p>
+         </editorialDecl>
+      </encodingDesc>
+      
+      <profileDesc>
+         <langUsage>
+            <language ident="la">Latin</language>
+         </langUsage>
+      </profileDesc>
+      
+      <revisionDesc>
+         <change when="2026-12-17">Initial creation of the 
+            Bergamo transcription document.</change>
+      </revisionDesc>
+   </teiHeader>
+   <text xml:lang="la">
+      <body>
+         <div type="book" n="2" xml:id="bergamo-b2">
+            <pb n="10r" xml:id="bergamo-p10r"/>
+            <head rend="red">Incipit liber secundus Constantinopoleos </head>
+            <head rend="red" type="argument">Foedera graviorum narrat, phrygiumque secundus</head>
+            <l n="1" xml:id="bergamo-b2-v001"><lb n="1" xml:id="bergamo-p10r-l01"/><hi
+                  rend="illuminated-initial">M</hi>aximus interea mo<ex>n</ex>di pater, omnia <lb
+                  n="2" xml:id="bergamo-p10r-l02"/>parent</l>
+            
+            <l n="2" xml:id="bergamo-b2-v002">
+               <lb n="3" xml:id="bergamo-p10r-l03"/>Cui celum,
+               terras, terrasque obeuntia
+               <lb n="4" xml:id="bergamo-p10r-l04"/>magna.
+            </l>
+            
+            <l n="3" xml:id="bergamo-b2-v003"><lb n="5" xml:id="bergamo-p10r-l05"/>Aequora qui
+               fecit, qui certo et numine torquet</l>
+            
+            <l n="4" xml:id="bergamo-b2-v004"><lb n="6" xml:id="bergamo-p10r-l06"/>Haud ultra est rabiem passus procedere tantam</l>
+            
+            <l n="5" xml:id="bergamo-b2-v005"><lb n="7" xml:id="bergamo-p10r-l07"/>Impune ad quaestum; nam dum rex improbus omni</l>
+            
+            <l n="6" xml:id="bergamo-b2-v006"><lb n="8" xml:id="bergamo-p10r-l08"/>Fraude refert
+               fidei misteria; dumque timeri<note place="margin-right" rend="red">Mors uominis regis</note></l>
+            
+            <l n="7" xml:id="bergamo-b2-v007"><lb n="9" xml:id="bergamo-p10r-l09"/>A teucro simulans
+               querit, ridetque benignum</l>
+            
+            <l n="8" xml:id="bergamo-b2-v008"><lb n="10" xml:id="bergamo-p10r-l10"/>Pontificem,
+               cruda rapitur sub tartara morte</l>
+            
+            <l n="9" xml:id="bergamo-b2-v009"><lb n="11" xml:id="bergamo-p10r-l11"/>Aeresis et
+               princeps marcus manifesta rependit</l>
+            
+            <l n="10" xml:id="bergamo-b2-v010"><lb n="12" xml:id="bergamo-p10r-l12"/>Supplicia;
+               exemplum cunctis nam putrida uiuus<note place="margin-right" rend="red">horridum genus mortis</note></l>
+            
+            <l n="11" xml:id="bergamo-b2-v011"><lb n="13" xml:id="bergamo-p10r-l13"/>Pectore concepta ut mendacia fuderat olim</l>
+            
+            <l n="12" xml:id="bergamo-b2-v012"><lb n="14" xml:id="bergamo-p10r-l14"/>Foeda,
+               nephasque omne tetro eructavat ore;</l>
+            
+            <l n="13" xml:id="bergamo-b2-v013"><lb n="15" xml:id="bergamo-p10r-l15"/>Sic moriens
+               quibus ora suus defluxus adima</l>
+            
+            <l n="14" xml:id="bergamo-b2-v014"><lb n="16" xml:id="bergamo-p10r-l16"/>Ventris erat corrupta vomit per pectus anhelum</l>
+            
+            <l n="15" xml:id="bergamo-b2-v015"><lb n="17" xml:id="bergamo-p10r-l17"/>Mansa, et sic stomachi tetro internectus odore est.</l>
+            
+            <l n="16" xml:id="bergamo-b2-v016"><lb n="18" xml:id="bergamo-p10r-l18"/>O vexi
+               immemores graii, o virtutis inanes!</l>
+            
+            <l n="17" xml:id="bergamo-b2-v017"><lb n="19" xml:id="bergamo-p10r-l19"/>Pectora non
+               clarum vobis pro crine poenam</l>
+            
+            <l n="18" xml:id="bergamo-b2-v018"><lb n="20" xml:id="bergamo-p10r-l20"/>Infando hunc
+               h<ex>ab</ex>uisse fuit; non terruit hoc te</l>
+            
+            <l n="19" xml:id="bergamo-b2-v019"><lb n="21" xml:id="bergamo-p10r-l21"
+               />Constantinapolis; genus hoc dum videris horrens</l>
+            
+            <l n="20" xml:id="bergamo-b2-v020"><lb n="22" xml:id="bergamo-p10r-l22"/>Mortis
+               inaudite. Christi infensissimus hostis</l>
+            
+            <l n="21" xml:id="bergamo-b2-v021"><lb n="23" xml:id="bergamo-p10r-l23"/>Arrius et
+               pestis mondi, mysteria contra <note place="margin-right" rend="red">Arrius hereticus</note></l>
+            
+            <l n="22" xml:id="bergamo-b2-v022"><lb n="24" xml:id="bergamo-p10r-l24"/>Crimina commentus fidei, dum perstat, et acri</l>
+            
+            <l n="23" xml:id="bergamo-b2-v023"><lb n="25" xml:id="bergamo-p10r-l25"/>Audaciique
+               nimis uerbo convellere certat</l>
+            
+            <l n="24" xml:id="bergamo-b2-v024"><lb n="26" xml:id="bergamo-p10r-l26"/>Impius  fundata
+               dei incommota potenti.</l>
+         </div>
+         
+      </body>
+   </text>
+</TEI>

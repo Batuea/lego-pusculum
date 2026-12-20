@@ -1,0 +1,71 @@
+<%- include('partials/head') %>
+<%- include('partials/nav') %>
+<% const compare=view==='facsimile', groups=['manuscripts','printed_editions']; %>
+<main class="wrap facs" data-witness="<%= sel.id %>">
+  <%- include('partials/poem-header') %>
+  <nav class="wtabs" aria-label="<%= __('credit') %>">
+    <% for(const g of groups){ %><div class="group"><small><%= __(g) %></small>
+    <% for(const w of sources.filter(x=>x.category===g)){ const on=w.id===sel.id; %>
+      <a href="<%= url(view,w.id) %>" data-w="<%= w.id %>" class="wtab<%= on?' on':'' %>" <%- on?'aria-current="page"':'' %>><%= w.label %><span class="tip" role="tooltip"><%= w.credit+' '+w.shelfmark %></span></a>
+    <% } %></div><% } %>
+    <button id="analysis-toggle" type="button" class="wtab on" aria-pressed="true"><%= __('analysis') %> <span aria-hidden="true">ON</span></button>
+  </nav>
+  <% if(compare){ %>
+  <details class="filters"><summary><%= __('filters') %> · <span id="count"></span></summary>
+    <div><% for(const g of ['all',...groups]){ %><button class="wtab" data-group="<%= g %>"><%= __(g) %></button><% } %></div>
+    <div><% for(const w of sources){ %><label><input type="checkbox" checked data-source="<%= w.id %>"> <%= w.label %></label><% } %></div>
+    <div><b><%= __('include') %></b>
+    <% for(const c of ['text','orth','graphic','case','punct','abbr','space']){ %>
+      <label><input type="checkbox" data-cat="<%= c %>" <%= c==='space'?'':'checked' %>> <%= __(c) %></label><% } %></div>
+    <div><b><%= __('ignore') %></b>
+    <% for(const c of ['uv','ij','lig','amp','hyphen','custom']){ %>
+      <label><input type="checkbox" data-ignore="<%= c %>"> <%= ({uv:'u/v',ij:'i/j',amp:'& / et'})[c]||__(c) %></label><% } %></div>
+  </details>
+  <% } %>
+  <div class="<%= compare?'facs-grid':'lcols' %>">
+    <article class="facs-text <%= compare?'':'poem' %>">
+      <button class="print-head" data-v="head"><% for(const h of sel.head){ %><span class="<%= h.rend %>"><%= h.text %></span><% } %></button>
+      <% for(const v of Object.values(sel.verses)){ %>
+      <div class="fverse <%= v.rend %>" id="v<%= v.n %>" data-v="<%= v.n %>">
+        <button class="vn" aria-label="<%= __('verse')+' '+v.n %>"><%= v.n %></button>
+        <span class="vt"><% for(const t of v.tokens){ if(t.br){ %><br><% }else{ %><%= t.space %><% } %><button id="<%= t.id %>" class="token <%= t.kind %>" data-token="<%= t.id %>"><% [...t.text].forEach((c,i)=>{ %><span class="<%= t.styles[i] %>"><%= c %></span><% }) %></button><% } %></span>
+      </div>
+      <% for(const note of v.notes){ %><button class="marginal <%= note.rend %>" data-v="<%= note.id %>" data-verse="<%= v.n %>"><%= [note.marker,note.text].filter(Boolean).join(' ') %></button><% }} %>
+    </article>
+    <% if(compare){ %>
+    <figure class="facs-img">
+      <div class="tools">
+        <button data-step="-1" aria-label="<%= __('prev') %>">‹</button>
+        <select id="folio" aria-label="<%= __('page') %>"><% for(const p of sel.sequence){ %><option><%= p %></option><% } %></select>
+        <button data-step="1" aria-label="<%= __('next') %>">›</button>
+        <input type="range" min="100" max="450" step="10" value="100" id="zoom" aria-label="<%= __('zoom') %>">
+        <button id="reset">100%</button>
+      </div>
+      <div class="viewport" tabindex="0" aria-label="<%= sel.label %>">
+      <% for(const [p,page] of Object.entries(sel.pages)){ %>
+        <div class="page" data-page="<%= p %>">
+          <img src="<%= image+page.image %>" width="<%= page.width %>" height="<%= page.height %>" alt="<%= sel.label+' · '+p %>" draggable="false">
+          <svg viewBox="0 0 <%= page.width %> <%= page.height %>">
+           <% for(const z of page.zones){ %>
+            <a href="#v<%= z.verse %>" aria-label="<%= z.role+' '+z.verse %>" data-v="<%= z.target %>" data-verse="<%= z.verse %>"><polygon id="<%= z.id %>" points="<%= z.points %>"/></a>
+           <% } %>
+          </svg>
+        </div>
+      <% } %>
+      </div>
+      <figcaption><%= sel.imageCredit+' '+sel.shelfmark %> · <span id="current"></span></figcaption>
+    </figure>
+    <% }else{ %><aside class="comm"><%= __('comment') %></aside><% } %>
+  </div>
+  <% if(compare){ %><section class="apparatus" aria-labelledby="app-title">
+    <h2 id="app-title"><%= __('apparatus') %></h2>
+    <ol class="places"></ol>
+  </section><% } %>
+  <div class="popover" id="popover" role="dialog" aria-labelledby="popover-title" hidden>
+    <div class="popover-bar"><h2 id="popover-title"></h2><button class="popover-close" aria-label="<%= __('close') %>">✕</button></div>
+    <div id="tabs"></div><div class="popover-body"></div>
+  </div>
+</main>
+<script type="application/json" id="edition"><%- JSON.stringify({edition,strings}).replace(/</g,'\\u003c') %></script>
+<script src="<%= asset %>/js/facsimile.js" defer></script>
+<%- include('partials/footer') %>

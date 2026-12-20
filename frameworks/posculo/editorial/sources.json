@@ -1,0 +1,77 @@
+[
+  {
+    "id": "bergamo",
+    "label": "Bergamo",
+    "siglum": "B",
+    "credit": "Biblioteca Civica Angelo Mai",
+    "imageCredit": "Biblioteca Civica Angelo Mai",
+    "shelfmark": "MA 516 / Γ V 21",
+    "date": null,
+    "category": "manuscripts",
+    "tei": "tei/bergamo.xml",
+    "images": "images/bergamo",
+    "pagexml": "pagexml/bergamo",
+    "alignment": "alignment/bergamo/links.csv",
+    "sequence": [
+      "10r"
+    ],
+    "status": "unreviewed"
+  },
+  {
+    "id": "berlin",
+    "label": "Berlin",
+    "siglum": "D",
+    "credit": "Staatsbibliothek zu Berlin",
+    "imageCredit": "Staatsbibliothek zu Berlin",
+    "shelfmark": "Ms. lat. qu. 542",
+    "date": null,
+    "category": "manuscripts",
+    "tei": "tei/berlin.xml",
+    "images": "images/berlin",
+    "pagexml": "pagexml/berlin",
+    "alignment": "alignment/berlin/10r-10v-links.csv",
+    "sequence": [
+      "10r",
+      "10v"
+    ],
+    "status": "unreviewed"
+  },
+  {
+    "id": "bergantini_1740",
+    "label": "Bergantini 1740",
+    "siglum": "Bg",
+    "credit": "Bergantini (1740), pp. 269–271",
+    "imageCredit": "Bergantini (1740), pp. 269–271",
+    "shelfmark": "",
+    "date": 1740,
+    "category": "printed_editions",
+    "tei": "tei/bergantini_1740.xml",
+    "images": "images/bergantini_1740",
+    "pagexml": "pagexml/bergantini_1740",
+    "alignment": "alignment/bergantini_1740/Bergantini-1740-verse-map.csv",
+    "sequence": [
+      "269",
+      "270",
+      "271"
+    ],
+    "status": "unreviewed"
+  },
+  {
+    "id": "ellissen_1857",
+    "label": "Ellissen 1857",
+    "siglum": "E",
+    "credit": "Ellissen (1857), p. 27",
+    "imageCredit": "Ellissen (1857), p. 27",
+    "shelfmark": "",
+    "date": 1857,
+    "category": "printed_editions",
+    "tei": "tei/ellissen_1857.xml",
+    "images": "images/ellissen_1857",
+    "pagexml": "pagexml/ellissen_1857",
+    "alignment": "alignment/ellissen_1857/27-links.csv",
+    "sequence": [
+      "27"
+    ],
+    "status": "unreviewed"
+  }
+]
