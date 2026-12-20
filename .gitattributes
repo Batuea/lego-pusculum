@@ -1,0 +1,3 @@
+# The accepted checksums include the original line endings, including CSV CRLF.
+sources/** -text
+docs/tei/** -text

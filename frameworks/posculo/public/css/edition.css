@@ -61,3 +61,16 @@ input {accent-color:var(--main)}
 
 .wits .source-link {text-decoration:underline;text-underline-offset:3px}
 .wits .source-link:hover,.wits .source-link:focus-visible {color:var(--accent)}
+
+.project-source {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  align-items:baseline;
+  gap:1rem;
+}
+.tei-download {
+  color:var(--main);
+  font-size:1rem;
+  white-space:nowrap;
+  text-underline-offset:.18em;
+}

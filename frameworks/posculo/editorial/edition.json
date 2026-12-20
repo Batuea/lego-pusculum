@@ -1,0 +1,7 @@
+{
+  "book": 2,
+  "label": "II",
+  "methodScope": {"book": 2, "coverage": "1–24"},
+  "registry": "sources.json",
+  "review": "review.json"
+}

@@ -1,10 +1,23 @@
+// Use the original XML bytes when the Project page is opened directly from disk.
+// Over HTTP, retain the ordinary relative download links.
+if (location.protocol === 'file:') {
+  for (const link of document.querySelectorAll('.tei-download[data-xml]')) {
+    link.href = 'data:application/xml;base64,' + link.dataset.xml;
+  }
+}
+
 // Lists that open from a title or a picker (<details>): one open at a time; Esc or a click outside closes them.
 (() => {
   const pickers = [...document.querySelectorAll('details.poem-picker, details.list-picker')];
   if (!pickers.length) return;
-  pickers.forEach((d) => d.addEventListener('toggle', () => {
-    if (d.open) pickers.forEach((o) => { if (o !== d) o.open = false; });
-  }));
+  pickers.forEach((d) =>
+    d.addEventListener('toggle', () => {
+      if (d.open)
+        pickers.forEach((o) => {
+          if (o !== d) o.open = false;
+        });
+    }),
+  );
   document.addEventListener('keydown', (e) => {
     if (e.key !== 'Escape') return;
     const open = pickers.find((d) => d.open);
@@ -14,6 +27,8 @@
     }
   });
   document.addEventListener('click', (e) => {
-    pickers.forEach((d) => { if (d.open && !d.contains(e.target)) d.open = false; });
+    pickers.forEach((d) => {
+      if (d.open && !d.contains(e.target)) d.open = false;
+    });
   });
 })();

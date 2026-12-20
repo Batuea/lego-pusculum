@@ -5,7 +5,7 @@
 <% sources.slice(0,2).reverse().forEach((w,i)=>{ %>
 <img class="<%= i?'c-front':'c-back' %>" src="<%= image+w.pages[w.sequence[0]].image %>" alt="<%= w.label %>">
 <% }) %></div><figcaption><%= sources.slice(0,2).map(w=>w.label+', '+w.shelfmark).join(' — ') %></figcaption></figure>
-<div class="hero-txt"><h1>Lego <span class="title-script">Pusculum</span></h1><p>Ubertino Posculo<br><i>Constantinopoleos</i> II, 1–24</p>
+<div class="hero-txt"><h1>Lego <span class="title-script">Pusculum</span></h1><p>Ubertino Posculo<br><i>Constantinopoleos</i> <%= edition.label %>, <%= edition.coverage %></p>
 <p><%= __('editor') %> Batu Atlamaz</p>
 <a class="wtab on" href="<%= confrontoHref %>"><%= __('read') %> →</a></div>
 </div></main><%- include('partials/footer') %>

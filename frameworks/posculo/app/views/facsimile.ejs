@@ -1,6 +1,6 @@
 <%- include('partials/head') %>
 <%- include('partials/nav') %>
-<% const compare=view==='facsimile', groups=['manuscripts','printed_editions']; %>
+<% const compare=view==='facsimile'; %>
 <main class="wrap facs" data-witness="<%= sel.id %>">
   <%- include('partials/poem-header') %>
   <nav class="wtabs" aria-label="<%= __('credit') %>">
@@ -24,7 +24,7 @@
   <% } %>
   <div class="<%= compare?'facs-grid':'lcols' %>">
     <article class="facs-text <%= compare?'':'poem' %>">
-      <button class="print-head" data-v="head"><% for(const h of sel.head){ %><span class="<%= h.rend %>"><%= h.text %></span><% } %></button>
+      <button class="print-head" id="head" data-v="head"><% for(const h of sel.head){ %><span class="<%= h.rend %>"><%= h.text %></span><% } %></button>
       <% for(const v of Object.values(sel.verses)){ %>
       <div class="fverse <%= v.rend %>" id="v<%= v.n %>" data-v="<%= v.n %>">
         <button class="vn" aria-label="<%= __('verse')+' '+v.n %>"><%= v.n %></button>
@@ -42,12 +42,12 @@
         <button id="reset">100%</button>
       </div>
       <div class="viewport" tabindex="0" aria-label="<%= sel.label %>">
-      <% for(const [p,page] of Object.entries(sel.pages)){ %>
+      <% for(const [p,page] of sel.sequence.map(label => [label, sel.pages[label]])){ %>
         <div class="page" data-page="<%= p %>">
           <img src="<%= image+page.image %>" width="<%= page.width %>" height="<%= page.height %>" alt="<%= sel.label+', '+p %>" draggable="false">
           <svg viewBox="0 0 <%= page.width %> <%= page.height %>">
            <% for(const z of page.zones){ %>
-            <a href="#v<%= z.verse %>" aria-label="<%= z.role+' '+z.verse %>" data-v="<%= z.target %>" data-verse="<%= z.verse %>"><polygon id="<%= z.id %>" points="<%= z.points %>"/></a>
+            <a href="#<%= z.role === 'heading' ? 'head' : 'v' + z.verse %>" aria-label="<%= z.role+' '+z.verse %>" data-v="<%= z.target %>" data-verse="<%= z.verse %>"><polygon id="<%= z.domId || z.id %>" points="<%= z.points %>"/></a>
            <% } %>
           </svg>
         </div>
@@ -66,6 +66,7 @@
     <div id="tabs"></div><div class="popover-body"></div>
   </div>
 </main>
-<script type="application/json" id="edition"><%- JSON.stringify({edition,strings}).replace(/</g,'\\u003c') %></script>
+<script type="application/json" id="edition"><%- JSON.stringify({strings}).replace(/</g,'\\u003c') %></script>
+<script src="<%= asset %>/data/edition.js" defer></script>
 <script src="<%= asset %>/js/facsimile.js" defer></script>
 <%- include('partials/footer') %>

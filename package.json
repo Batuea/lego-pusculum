@@ -1,0 +1,10 @@
+{
+  "name": "lego-pusculum",
+  "private": true,
+  "scripts": {
+    "update": "npm --prefix frameworks/posculo run update",
+    "preview": "npm --prefix frameworks/posculo run preview",
+    "publish": "npm --prefix frameworks/posculo run publish",
+    "test": "npm --prefix frameworks/posculo test"
+  }
+}

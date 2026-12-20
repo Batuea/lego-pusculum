@@ -15,70 +15,41 @@ At [II.22](https://batuea.github.io/lego-pusculum/it-facsimile-bergamo.html#v=22
 | [Bergantini](sources/tei/bergantini_1740.xml) | 1740 edition, pp. 269–271 |
 | [Ellissen](sources/tei/ellissen_1857.xml) | 1857 edition, p. 27 |
 
-The comparison starts from the [TEI transcriptions](sources/tei). By default it disregards punctuation, capitalisation, spacing and the differences between *u* and *v* and between *&* and *et*. These settings can be changed under **Fonti e criteri di confronto** without altering the transcriptions. Abbreviation expansions appear in plain type because they have been marked up inconsistently.
+On **Project** (Italian **Progetto**), use **TEI XML ↓** beside a witness in the sources list to download its complete transcription. Select the witness name to open the comparison. Each download preserves the original bytes, including the header and line endings.
 
-The apparatus is provisional. The software groups readings by verse and flags differences for review. The English glosses come from a [local Latin glossary](references/posculo-edition/latin.py). Where a word has several senses, the program looks for context words in the same verse or falls back on the order of the entries.
+## What the comparison shows
 
-## Correcting a transcription
+The builder groups the transcribed words for each verse and records where the witnesses differ. The reader can change how these groups appear under **Fonti e criteri di confronto**. By default the comparison disregards punctuation, capitalisation, spacing, *u/v* and *&/et*. Abbreviation expansions appear in plain type because they have been marked up inconsistently.
 
-For a spelling correction within a verse, the only source to edit is the corresponding XML file. The [PAGE XML](sources/pagexml) records the regions drawn in eScriptorium, and the [alignment tables](sources/alignment) link those regions to verses. A change of letters leaves those links intact.
+A group of readings is a computational proposal. The editor decides its significance. A witness without a transcription of a verse contributes no reading to that comparison. The [English glossary](references/posculo-edition/glossary.tsv) offers passage-specific suggestions using cues in the same verse. Logeion opens separately.
 
-### First setup on macOS
+## Run locally
 
-Use Node.js 22 or later and Python 3.10 or later. Run these commands once in Terminal from the directory where you want to keep the repository. If you already have a clone, open it and skip the first two commands.
+Use Node.js 22 or later with npm, Python 3.10 or later, Bash and `xmllint` from libxml2. The TEI schema is included. Once dependencies are installed, the build runs offline without eScriptorium or Kraken.
 
-```sh
-git clone https://github.com/Batuea/lego-pusculum.git
-cd lego-pusculum
-cd frameworks/posculo
-npm ci
-mkdir -p public/data
-cd ../..
-```
-
-### Edit and check the text
-
-Start in the root of the clone, the folder containing `publish.py`. Run `git pull --ff-only` before editing. Open the relevant file in `sources/tei/` in oXygen, correct the text and save. Leave the verse numbers, XML identifiers and line breaks in place.
-
-Review the changes against the facsimile before continuing.
+From the repository root, install the locked dependencies once, and again after a lockfile change.
 
 ```sh
-git diff -- sources/tei
+cd ~/lego-pusculum
+npm --prefix frameworks/posculo ci
 ```
 
-The tests compare each XML file with a saved checksum. Once you have checked **all** the changes shown above, update the checksums and rebuild the collation, glosses and reading pages.
+| Command from the repository root | Result |
+| --- | --- |
+| `npm run update` | Checks source digests and TEI, rebuilds the data, exports HTML and runs the tests. |
+| `npm run preview` | Serves the latest export at [127.0.0.1:8000](http://127.0.0.1:8000/). Stop with Ctrl-C. |
+| `npm run publish` | Runs the complete update and prepares [docs/](docs) locally for GitHub Pages. It performs no Git or remote operations. |
 
-```sh
-cd frameworks/posculo
-shasum -a 256 ../../sources/tei/*.xml > app/tests/original.sha256
-npm run build:data
-npm run export
-npm test
-```
+Run **update** before previewing edits. Use `PORT=8080 npm run preview` if port 8000 is occupied. Opening [docs/index.html](docs/index.html) from a local checkout also works. The last local publication may differ from the latest export.
 
-Stop if a command fails. Some tests check specific readings, including *commentus* and *commentans* in II.22. If a correction changes one of those readings, check the evidence and the corresponding test in [test_build.py](frameworks/posculo/pipeline/test_build.py) before publishing.
+## Maintain the edition
 
-### Preview and publish
+- Start with the [maintenance guide](MAINTENANCE.md) for a walkthrough of II.22, the scoring rules, source checks, adding folios and witnesses, and the publication process.
+- Consult the [verification and handover notes](HANDOVER.md) for the baseline, changes, tests and remaining editorial questions.
+- Review `frameworks/posculo/public/data/validation.json` after a build. **REVIEW** identifies evidence to examine. A failed command stops the workflow.
 
-After the tests pass, return to the repository root and prepare the copy served by GitHub Pages.
-
-```sh
-cd ../..
-python3 publish.py
-open docs/index.html
-```
-
-Check the corrected word and its variants in **Confronto**. GitHub Pages serves `docs/` from `main`, so the updated pages and the XML need to go into the same commit. Adapt the example commit message to the correction.
-
-```sh
-git add sources/tei frameworks/posculo/app/tests/original.sha256 docs
-git diff --cached --stat
-git commit -m "Correct the Bergamo transcription at II.12"
-git push origin main
-```
-
-Follow the [Pages deployment](https://github.com/Batuea/lego-pusculum/actions) and check the verse on the public site once it finishes.
+A mismatch in an accepted checksum calls for a comparison against the source. Never refresh a whole manifest to clear a failing test. The build cannot accept source changes on the editor’s behalf.
 
 ## Credits
 
-The interface adapts [LeggoLeopardi](https://github.com/LeggoLeopardi/LeggoLeopardi) at commit `09446eb` (ISC licence as declared in its package metadata). Image rights remain with the respective holders.
+The interface adapts [LeggoLeopardi](https://github.com/LeggoLeopardi/LeggoLeopardi) at commit `09446eb` (ISC licence as declared in its package metadata). Image rights remain with the respective holders. The [TEI P5 schema](frameworks/posculo/pipeline/schema/tei_all.rng) is distributed with the [TEI Consortium licence](frameworks/posculo/pipeline/schema/TEI.LICENSE.TXT).

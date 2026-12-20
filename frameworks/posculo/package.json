@@ -2,7 +2,7 @@
   "name": "legoposculum",
   "version": "1.0.0",
   "private": true,
-  "description": "Constantinopoleos II.1\u201324",
+  "description": "Lego Pusculum, digital edition of the Constantinopoleos",
   "main": "app/app.js",
   "engines": {
     "node": ">=22"
@@ -10,9 +10,13 @@
   "scripts": {
     "start": "node app/server.js",
     "dev": "node app/server.js",
-    "test": "bash pipeline/build.sh test && node --test app/tests/*.test.js",
+    "test": "bash pipeline/build.sh test && node --test app/tests/*.test.js && node app/tests/dom.mjs",
     "build:data": "bash pipeline/build.sh",
-    "export": "node pipeline/export.js"
+    "export": "node pipeline/export.js",
+    "update": "npm run build:data && npm run export && npm test",
+    "preview": "bash pipeline/build.sh preview",
+    "publish": "npm run update && bash pipeline/build.sh publish",
+    "test:browser": "node app/tests/browser.mjs"
   },
   "license": "ISC",
   "dependencies": {
@@ -22,6 +26,8 @@
     "i18n": "^0.15.4"
   },
   "devDependencies": {
+    "linkedom": "^0.18.15",
+    "playwright": "^1.62.1",
     "supertest": "^7.3.0"
   }
 }
