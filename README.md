@@ -16,12 +16,12 @@ The edition currently covers the first 24 verses of Book II. Each of the four wi
 ## Example: A reading at II.22
 
 [**Bergamo, f. 10r**](https://batuea.github.io/lego-pusculum/it-facsimile-bergamo.html#v=22)<br>
-*Crimina commentus fidei, dum perstat, et acri*
+*Crimina **commentus** fidei, dum perstat, et acri*
 
 [**Berlin, f. 10v**](https://batuea.github.io/lego-pusculum/it-facsimile-berlin.html#v=22)<br>
-*Crimina commentans, fidei dum perstat, et acri*
+*Crimina **commentans**, fidei dum perstat, et acri*
 
-Both printed editions agree here with Bergamo. In *Confronto*, selecting *commentus* in the Bergamo transcription brings up the Berlin reading. To compare the position of the comma as well, enable *Punteggiatura* under *Fonti e criteri di confronto*.
+For example, both printed editions agree here with Bergamo. In *Confronto*, selecting *commentus* in the Bergamo transcription brings up the Berlin reading. To compare the position of the comma as well, enable *Punteggiatura* under *Fonti e criteri di confronto*.
 
 The apparatus is provisional. The [TEI transcriptions](sources/tei), [line coordinates from eScriptorium](sources/pagexml) and [links between text and image](sources/alignment) are available in this repository. For the collation method and instructions on running the edition locally, see the [maintenance guide](MAINTENANCE.md).
 
