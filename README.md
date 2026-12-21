@@ -2,7 +2,7 @@
 
 A digital edition of Ubertino Posculo’s *Constantinopoleos*.
 
-[Read the edition](https://batuea.github.io/lego-pusculum/) · [Download the TEI transcriptions](https://batuea.github.io/lego-pusculum/it-progetto.html)
+[Read the edition](https://batuea.github.io/lego-pusculum/) or [Download the TEI transcriptions](https://batuea.github.io/lego-pusculum/it-progetto.html)
 
 The edition currently covers the first 24 verses of Book II. Each of the four witnesses can be read alongside its facsimile.
 
