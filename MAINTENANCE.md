@@ -1,6 +1,20 @@
 # Maintaining Lego Pusculum
 
-## A demonstration for supervisors
+## Running the edition locally
+
+Install Node.js 22 or later, Python 3.10 or later, Bash and `xmllint` (libxml2). From the root of the repository, install the locked dependencies once and repeat the first command whenever the lockfile changes.
+
+```sh
+npm --prefix frameworks/posculo ci
+npm run update
+npm run preview
+```
+
+Open [the preview](http://127.0.0.1:8000/) and stop it with Ctrl-C. Set `PORT=8080` before `npm run preview` to use another port. Run `npm run update` after edits to validate the sources, rebuild the data, export the HTML and run the tests.
+
+Use `npm run publish` to repeat these checks and prepare `docs/` locally. Publishing to GitHub Pages requires a separate Git push. Links to the Project pages, stylesheets and scripts in the published HTML carry a short content digest in `?v=`. This lets a browser request a revised file while keeping the original filenames and bookmarks valid.
+
+## Comparing the witnesses at II.22
 
 Open **Confronto** at [II.22](https://batuea.github.io/lego-pusculum/it-facsimile-bergamo.html#v=22) or use the same filename in your local preview. Select *commentus*, then the Berlin reading *commentans*. The selected verse stays the same and the viewer moves to Berlin f. 10v. Open **Project** or **Progetto** and select **TEI XML ↓** on the Berlin row to inspect that transcription. Three different operations make this possible.
 
@@ -141,7 +155,7 @@ The generated `edition.json` is the data model. `edition.js` serves the same dat
 
 ### Tests and compatibility
 
-Use the root commands in the [README](README.md). The original commands also work from the app directory.
+The commands above run from the repository root. To run individual stages from the app directory, use the following commands.
 
 ```sh
 cd frameworks/posculo

@@ -15,10 +15,12 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
-from frameworks.posculo.pipeline.validation import APP, OUT, ROOT, SRC, verify_sources
+from frameworks.posculo.pipeline.validation import APP, OUT, ROOT, SRC, sha256, verify_sources
 
 SITE = ROOT / "docs"
 OFFLINE = APP / "offline"
+PROJECT_PAGES = {"it-progetto.html", "en-progetto.html"}
+LOCAL_LINK = re.compile(r'((?:href|src)=")(?:\.\./public/|\.\./\.\./\.\./sources/)?([^"]+)"')
 
 
 class PageLinks(HTMLParser):
@@ -45,7 +47,7 @@ class PageLinks(HTMLParser):
 
 def check_site(site: Path, edition: dict) -> None:
     witnesses = edition["witnesses"]
-    projects = {"it-progetto.html", "en-progetto.html"}
+    projects = PROJECT_PAGES.copy()
     for page in sorted(site.glob("*.html")):
         parser = PageLinks()
         parser.feed(page.read_text(encoding="utf-8"))
@@ -91,6 +93,17 @@ def check_site(site: Path, edition: dict) -> None:
         raise ValueError(f"Missing Project pages: {sorted(projects)}. Run npm run update.")
 
 
+def versioned_links(site: Path, offline: Path) -> dict[str, str]:
+    """Refresh cached Project pages and assets without renaming public files."""
+    # Hash the export before rewriting links. The two language versions link to
+    # one another, so hashing the final HTML would make their versions circular.
+    versions = {name: sha256(offline / name)[:12] for name in PROJECT_PAGES}
+    for pattern in ("css/*.css", "js/*.js", "data/*.js"):
+        for asset in site.glob(pattern):
+            versions[asset.relative_to(site).as_posix()] = sha256(asset)[:12]
+    return {name: f"{name}?v={digest}" for name, digest in versions.items()}
+
+
 def prepare(site: Path) -> None:
     """Stage a self-contained snapshot using only the current export manifest."""
     verify_sources()
@@ -109,11 +122,17 @@ def prepare(site: Path) -> None:
             destination = site / name
             destination.parent.mkdir(exist_ok=True, parents=True)
             shutil.copyfile(SRC / name, destination)
+    links = versioned_links(site, OFFLINE)
+
+    def local_link(match: re.Match) -> str:
+        prefix, name = match.groups()
+        return prefix + links.get(name, name) + '"'
+
     for name in pages:
         if Path(name).name != name or not name.endswith(".html"):
             raise ValueError(f"Invalid offline page name: {name}")
         html = (OFFLINE / name).read_text(encoding="utf-8")
-        html = re.sub(r'((?:href|src)=")(?:\.\./public/|\.\./\.\./\.\./sources/)', r"\1", html)
+        html = LOCAL_LINK.sub(local_link, html)
         (site / name).write_text(html, encoding="utf-8")
     check_site(site, edition)
 
