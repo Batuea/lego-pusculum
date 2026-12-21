@@ -1,10 +1,10 @@
 # Lego Pusculum
 
-A digital edition of Ubertino Posculo’s *Constantinopoleos*, edited by Batu Atlamaz.
+A digital edition of Ubertino Posculo’s *Constantinopoleos*.
 
 [Read the edition](https://batuea.github.io/lego-pusculum/) · [Download the TEI transcriptions](https://batuea.github.io/lego-pusculum/it-progetto.html)
 
-The edition currently covers the first twenty-four verses of Book II. Each of the four witnesses can be read alongside its facsimile.
+The edition currently covers the first 24 verses of Book II. Each of the four witnesses can be read alongside its facsimile.
 
 ## Witnesses
 
@@ -13,7 +13,7 @@ The edition currently covers the first twenty-four verses of Book II. Each of th
 - [Bergantini](sources/tei/bergantini_1740.xml), 1740, pp. 269–271
 - [Ellissen](sources/tei/ellissen_1857.xml), 1857, p. 27
 
-## A reading at II.22
+## Example: A reading at II.22
 
 [**Bergamo, f. 10r**](https://batuea.github.io/lego-pusculum/it-facsimile-bergamo.html#v=22)<br>
 *Crimina commentus fidei, dum perstat, et acri*
