@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Constantinopoleos. Quarantana, Book II, verses 1–24</title>
+            <author>Ubertino Posculo</author>
+            <respStmt>
+               <resp>Source transcription and editorial responsibility</resp>
+               <name>Batu Atlamaz</name>
+            </respStmt>
+         </titleStmt>
+         <editionStmt>
+            <edition n="0.2">Working reference text based on Bergantini (1740)</edition>
+         </editionStmt>
+         <publicationStmt>
+            <p>Unpublished research prototype, 2026.</p>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl xml:id="bergantini1740">
+               <author>Ubertino Posculo</author>
+               <title>Constantinopoleos</title>
+               <editor>Bergantini</editor>
+               <date when="1740">1740</date>
+               <biblScope unit="page" from="269" to="271">269–271</biblScope>
+            </bibl>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <projectDesc>
+            <p>The Quarantana is the editable reference text of Lego Pusculum. Its initial text follows the verse readings of Bergantini (1740), Book II, lines 1–24.</p>
+         </projectDesc>
+         <editorialDecl>
+            <p>Each orthographic word is encoded as w, including attached enclitics. Punctuation is encoded separately as pc. Spelling, capitalisation and punctuation follow the source transcription.</p>
+            <p>Identifiers record initial allocation within book and verse. Document order determines reading order. Preserve IDs through corrections, allocate unused IDs for additions and review external links after splits, mergers or deletions.</p>
+         </editorialDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="la">Latin</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+         <change when="2026-12-22">Established a separate tokenised reference text for II.1–24. Retained verse and token IDs. Printed paratext and page layout remain in the source transcription.</change>
+         <change when="2026-12-18">Batu Atlamaz prepared the source transcription of Bergantini (1740).</change>
+      </revisionDesc>
+   </teiHeader>
+   <text xml:lang="la">
+      <body>
+         <div type="book" n="2" xml:id="q-b02">
+            <l n="1" xml:id="q-b02-v0001"><w xml:id="q-b02-v0001-w001">Maximus</w> <w xml:id="q-b02-v0001-w002">interea</w> <w xml:id="q-b02-v0001-w003">mundi</w> <w xml:id="q-b02-v0001-w004">pater</w><pc xml:id="q-b02-v0001-pc001">,</pc> <w xml:id="q-b02-v0001-w005">omnia</w> <w xml:id="q-b02-v0001-w006">parent</w></l>
+            <l n="2" xml:id="q-b02-v0002"><w xml:id="q-b02-v0002-w001">Cui</w><pc xml:id="q-b02-v0002-pc001">;</pc> <w xml:id="q-b02-v0002-w002">caelum</w><pc xml:id="q-b02-v0002-pc002">,</pc> <w xml:id="q-b02-v0002-w003">terras</w><pc xml:id="q-b02-v0002-pc003">,</pc> <w xml:id="q-b02-v0002-w004">terrasque</w> <w xml:id="q-b02-v0002-w005">obeuntia</w> <w xml:id="q-b02-v0002-w006">magna</w></l>
+            <l n="3" xml:id="q-b02-v0003"><w xml:id="q-b02-v0003-w001">Aequora</w> <w xml:id="q-b02-v0003-w002">qui</w> <w xml:id="q-b02-v0003-w003">fecit</w><pc xml:id="q-b02-v0003-pc001">;</pc> <w xml:id="q-b02-v0003-w004">qui</w> <w xml:id="q-b02-v0003-w005">certo</w> <w xml:id="q-b02-v0003-w006">et</w> <w xml:id="q-b02-v0003-w007">numine</w> <w xml:id="q-b02-v0003-w008">torquet</w><pc xml:id="q-b02-v0003-pc002">:</pc></l>
+            <l n="4" xml:id="q-b02-v0004"><w xml:id="q-b02-v0004-w001">Haud</w> <w xml:id="q-b02-v0004-w002">ultra</w> <w xml:id="q-b02-v0004-w003">est</w> <w xml:id="q-b02-v0004-w004">rabiem</w> <w xml:id="q-b02-v0004-w005">passus</w> <w xml:id="q-b02-v0004-w006">procedere</w> <w xml:id="q-b02-v0004-w007">tantam</w></l>
+            <l n="5" xml:id="q-b02-v0005"><w xml:id="q-b02-v0005-w001">Impune</w> <w xml:id="q-b02-v0005-w002">ad</w> <w xml:id="q-b02-v0005-w003">quaestum</w><pc xml:id="q-b02-v0005-pc001">;</pc> <w xml:id="q-b02-v0005-w004">nam</w> <w xml:id="q-b02-v0005-w005">dum</w> <w xml:id="q-b02-v0005-w006">rex</w> <w xml:id="q-b02-v0005-w007">improbus</w> <w xml:id="q-b02-v0005-w008">omni</w></l>
+            <l n="6" xml:id="q-b02-v0006"><w xml:id="q-b02-v0006-w001">Fraude</w> <w xml:id="q-b02-v0006-w002">refert</w> <w xml:id="q-b02-v0006-w003">fidei</w> <w xml:id="q-b02-v0006-w004">misteria</w><pc xml:id="q-b02-v0006-pc001">,</pc> <w xml:id="q-b02-v0006-w005">dumque</w> <w xml:id="q-b02-v0006-w006">timeri</w></l>
+            <l n="7" xml:id="q-b02-v0007"><w xml:id="q-b02-v0007-w001">A</w> <w xml:id="q-b02-v0007-w002">Teucro</w> <w xml:id="q-b02-v0007-w003">simulans</w> <w xml:id="q-b02-v0007-w004">quaerit</w><pc xml:id="q-b02-v0007-pc001">;</pc> <w xml:id="q-b02-v0007-w005">ridetque</w> <w xml:id="q-b02-v0007-w006">benignum</w></l>
+            <l n="8" xml:id="q-b02-v0008"><w xml:id="q-b02-v0008-w001">Pontificem</w><pc xml:id="q-b02-v0008-pc001">,</pc> <w xml:id="q-b02-v0008-w002">cruda</w> <w xml:id="q-b02-v0008-w003">rapitur</w> <w xml:id="q-b02-v0008-w004">sub</w> <w xml:id="q-b02-v0008-w005">tartara</w> <w xml:id="q-b02-v0008-w006">morte</w><pc xml:id="q-b02-v0008-pc002">.</pc></l>
+            <l n="9" xml:id="q-b02-v0009"><w xml:id="q-b02-v0009-w001">Haeresis</w> <w xml:id="q-b02-v0009-w002">et</w> <w xml:id="q-b02-v0009-w003">princeps</w> <w xml:id="q-b02-v0009-w004">Marcus</w> <w xml:id="q-b02-v0009-w005">manifesta</w> <w xml:id="q-b02-v0009-w006">rependit</w></l>
+            <l n="10" xml:id="q-b02-v0010"><w xml:id="q-b02-v0010-w001">Supplicia</w><pc xml:id="q-b02-v0010-pc001">;</pc> <w xml:id="q-b02-v0010-w002">exemplum</w> <w xml:id="q-b02-v0010-w003">cunctis</w><pc xml:id="q-b02-v0010-pc002">;</pc> <w xml:id="q-b02-v0010-w004">nam</w> <w xml:id="q-b02-v0010-w005">putrida</w> <w xml:id="q-b02-v0010-w006">vivus</w></l>
+            <l n="11" xml:id="q-b02-v0011"><w xml:id="q-b02-v0011-w001">Pectore</w> <w xml:id="q-b02-v0011-w002">concepta</w> <w xml:id="q-b02-v0011-w003">ut</w> <w xml:id="q-b02-v0011-w004">mendacia</w> <w xml:id="q-b02-v0011-w005">fuderat</w> <w xml:id="q-b02-v0011-w006">olim</w></l>
+            <l n="12" xml:id="q-b02-v0012"><w xml:id="q-b02-v0012-w001">Foeda</w><pc xml:id="q-b02-v0012-pc001">,</pc> <w xml:id="q-b02-v0012-w002">nefasque</w> <w xml:id="q-b02-v0012-w003">omne</w> <w xml:id="q-b02-v0012-w004">tetro</w> <w xml:id="q-b02-v0012-w005">eructaverat</w> <w xml:id="q-b02-v0012-w006">ore</w><pc xml:id="q-b02-v0012-pc002">;</pc></l>
+            <l n="13" xml:id="q-b02-v0013"><w xml:id="q-b02-v0013-w001">Sic</w> <w xml:id="q-b02-v0013-w002">moriens</w><pc xml:id="q-b02-v0013-pc001">,</pc> <w xml:id="q-b02-v0013-w003">quibus</w> <w xml:id="q-b02-v0013-w004">ora</w> <w xml:id="q-b02-v0013-w005">suus</w> <w xml:id="q-b02-v0013-w006">defluxus</w> <w xml:id="q-b02-v0013-w007">ad</w> <w xml:id="q-b02-v0013-w008">una</w></l>
+            <l n="14" xml:id="q-b02-v0014"><w xml:id="q-b02-v0014-w001">Ventris</w> <w xml:id="q-b02-v0014-w002">erat</w> <w xml:id="q-b02-v0014-w003">corrupta</w> <w xml:id="q-b02-v0014-w004">vomit</w> <w xml:id="q-b02-v0014-w005">per</w> <w xml:id="q-b02-v0014-w006">pectus</w> <w xml:id="q-b02-v0014-w007">anhelum</w></l>
+            <l n="15" xml:id="q-b02-v0015"><w xml:id="q-b02-v0015-w001">Mansa</w><pc xml:id="q-b02-v0015-pc001">,</pc> <w xml:id="q-b02-v0015-w002">et</w> <w xml:id="q-b02-v0015-w003">sic</w> <w xml:id="q-b02-v0015-w004">stomachi</w> <w xml:id="q-b02-v0015-w005">tetro</w> <w xml:id="q-b02-v0015-w006">internectus</w> <w xml:id="q-b02-v0015-w007">odore</w> <w xml:id="q-b02-v0015-w008">est</w><pc xml:id="q-b02-v0015-pc002">.</pc></l>
+            <l n="16" xml:id="q-b02-v0016"><w xml:id="q-b02-v0016-w001">O</w> <w xml:id="q-b02-v0016-w002">vere</w> <w xml:id="q-b02-v0016-w003">immemores</w> <w xml:id="q-b02-v0016-w004">graii</w><pc xml:id="q-b02-v0016-pc001">,</pc> <w xml:id="q-b02-v0016-w005">o</w> <w xml:id="q-b02-v0016-w006">virtutis</w> <w xml:id="q-b02-v0016-w007">inanes</w><pc xml:id="q-b02-v0016-pc002">!</pc></l>
+            <l n="17" xml:id="q-b02-v0017"><w xml:id="q-b02-v0017-w001">Non</w> <w xml:id="q-b02-v0017-w002">igitur</w> <w xml:id="q-b02-v0017-w003">clarum</w> <w xml:id="q-b02-v0017-w004">vobis</w> <w xml:id="q-b02-v0017-w005">pro</w> <w xml:id="q-b02-v0017-w006">crimine</w> <w xml:id="q-b02-v0017-w007">poenam</w></l>
+            <l n="18" xml:id="q-b02-v0018"><w xml:id="q-b02-v0018-w001">Infando</w> <w xml:id="q-b02-v0018-w002">hanc</w> <w xml:id="q-b02-v0018-w003">habuisse</w> <w xml:id="q-b02-v0018-w004">fuit</w><pc xml:id="q-b02-v0018-pc001">;</pc> <w xml:id="q-b02-v0018-w005">non</w> <w xml:id="q-b02-v0018-w006">terruit</w> <w xml:id="q-b02-v0018-w007">et</w> <w xml:id="q-b02-v0018-w008">te</w></l>
+            <l n="19" xml:id="q-b02-v0019"><w xml:id="q-b02-v0019-w001">Constantina</w> <w xml:id="q-b02-v0019-w002">polis</w> <w xml:id="q-b02-v0019-w003">genus</w> <w xml:id="q-b02-v0019-w004">hoc</w> <w xml:id="q-b02-v0019-w005">dum</w> <w xml:id="q-b02-v0019-w006">videras</w> <w xml:id="q-b02-v0019-w007">horrens</w></l>
+            <l n="20" xml:id="q-b02-v0020"><w xml:id="q-b02-v0020-w001">Mortis</w> <w xml:id="q-b02-v0020-w002">inauditae</w><pc xml:id="q-b02-v0020-pc001">.</pc> <w xml:id="q-b02-v0020-w003">Christi</w> <w xml:id="q-b02-v0020-w004">infensissimus</w> <w xml:id="q-b02-v0020-w005">hostis</w></l>
+            <l n="21" xml:id="q-b02-v0021"><w xml:id="q-b02-v0021-w001">Impius</w><pc xml:id="q-b02-v0021-pc001">,</pc> <w xml:id="q-b02-v0021-w002">et</w> <w xml:id="q-b02-v0021-w003">pestis</w> <w xml:id="q-b02-v0021-w004">mundi</w><pc xml:id="q-b02-v0021-pc002">,</pc> <w xml:id="q-b02-v0021-w005">mysteria</w> <w xml:id="q-b02-v0021-w006">contra</w></l>
+            <l n="22" xml:id="q-b02-v0022"><w xml:id="q-b02-v0022-w001">Crimina</w> <w xml:id="q-b02-v0022-w002">commentus</w> <w xml:id="q-b02-v0022-w003">fidei</w><pc xml:id="q-b02-v0022-pc001">,</pc> <w xml:id="q-b02-v0022-w004">dum</w> <w xml:id="q-b02-v0022-w005">perstat</w><pc xml:id="q-b02-v0022-pc002">,</pc> <w xml:id="q-b02-v0022-w006">et</w> <w xml:id="q-b02-v0022-w007">acri</w></l>
+            <l n="23" xml:id="q-b02-v0023"><w xml:id="q-b02-v0023-w001">Audacique</w> <w xml:id="q-b02-v0023-w002">nimis</w> <w xml:id="q-b02-v0023-w003">verbo</w> <w xml:id="q-b02-v0023-w004">convellere</w> <w xml:id="q-b02-v0023-w005">certat</w></l>
+            <l n="24" xml:id="q-b02-v0024"><w xml:id="q-b02-v0024-w001">Arius</w> <w xml:id="q-b02-v0024-w002">fundata</w> <w xml:id="q-b02-v0024-w003">Dei</w> <w xml:id="q-b02-v0024-w004">incommota</w> <w xml:id="q-b02-v0024-w005">potenti</w></l>
+         </div>
+      </body>
+   </text>
+</TEI>

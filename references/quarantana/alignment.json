@@ -1,0 +1,452 @@
+{
+  "reference": "quarantana.xml",
+  "sourceCommit": "9e5ba046136064c99efb997a9ae2af5cf6cdf3fc",
+  "status": "Provisional. No readings adopted.",
+  "convention": "Each row contains reference word IDs, reference text, then witness readings in the listed order. Each reading gives first and last word (1-based inclusive) and transcribed text. Count words within each verse, including expansions and excluding notes and punctuation. Recheck after either text changes.",
+  "witnessOrder": [
+    "bergamo",
+    "berlin",
+    "bergantini_1740",
+    "ellissen_1857"
+  ],
+  "sources": {
+    "bergamo": {
+      "path": "../../sources/tei/bergamo.xml",
+      "blob": "59dbd55fc03def82ede976f8286eca67c3be076c"
+    },
+    "berlin": {
+      "path": "../../sources/tei/berlin.xml",
+      "blob": "0a02eaeb7684b4e288bc1f5b929173f2b45f9931"
+    },
+    "bergantini_1740": {
+      "path": "../../sources/tei/bergantini_1740.xml",
+      "blob": "c14900e8a4d36d20f4c0d6cb620acbad85554cf6"
+    },
+    "ellissen_1857": {
+      "path": "../../sources/tei/ellissen_1857.xml",
+      "blob": "591d94f46921fde1778331cab8786408ec39c3bb"
+    }
+  },
+  "verses": [
+    {
+      "referenceVerse": "q-b02-v0001",
+      "witnessVerses": [
+        "bergamo-b2-v001",
+        "berlin542-b2-v001",
+        "bergantini1740-b2-v001",
+        "ellissen1857-b2-v001"
+      ],
+      "rows": [
+        [["q-b02-v0001-w001"],"Maximus",[1,1,"Maximus"],[1,1,"Maximus"],[1,1,"Maximus"],[1,1,"Maximus"]],
+        [["q-b02-v0001-w002"],"interea",[2,2,"interea"],[2,2,"interea"],[2,2,"interea"],[2,2,"interea"]],
+        [["q-b02-v0001-w003"],"mundi",[3,3,"mondi"],[3,3,"mundi"],[3,3,"mundi"],[3,3,"mundi"]],
+        [["q-b02-v0001-w004"],"pater",[4,4,"pater"],[4,4,"pater"],[4,4,"pater"],[4,4,"pater"]],
+        [["q-b02-v0001-w005"],"omnia",[5,5,"omnia"],[5,5,"omnia"],[5,5,"omnia"],[5,5,"omnia"]],
+        [["q-b02-v0001-w006"],"parent",[6,6,"parent"],[6,6,"parent"],[6,6,"parent"],[6,6,"parent"]]
+      ]
+    },
+    {
+      "referenceVerse": "q-b02-v0002",
+      "witnessVerses": [
+        "bergamo-b2-v002",
+        "berlin542-b2-v002",
+        "bergantini1740-b2-v002",
+        "ellissen1857-b2-v002"
+      ],
+      "rows": [
+        [["q-b02-v0002-w001"],"Cui",[1,1,"Cui"],[1,1,"Cui"],[1,1,"Cui"],[1,1,"Cui"]],
+        [["q-b02-v0002-w002"],"caelum",[2,2,"caelum"],[2,2,"caelum"],[2,2,"caelum"],[2,2,"coelum"]],
+        [["q-b02-v0002-w003"],"terras",[3,3,"terras"],[3,3,"terras"],[3,3,"terras"],[3,3,"terras"]],
+        [["q-b02-v0002-w004"],"terrasque",[4,4,"terrasque"],[4,4,"terramque"],[4,4,"terrasque"],[4,4,"terrasque"]],
+        [["q-b02-v0002-w005"],"obeuntia",[5,5,"obeuntia"],[5,5,"obeuntia"],[5,5,"obeuntia"],[5,5,"obeuntia"]],
+        [["q-b02-v0002-w006"],"magna",[6,6,"magna"],[6,6,"magna"],[6,6,"magna"],[6,6,"magna"]]
+      ]
+    },
+    {
+      "referenceVerse": "q-b02-v0003",
+      "witnessVerses": [
+        "bergamo-b2-v003",
+        "berlin542-b2-v003",
+        "bergantini1740-b2-v003",
+        "ellissen1857-b2-v003"
+      ],
+      "rows": [
+        [["q-b02-v0003-w001"],"Aequora",[1,1,"Aequora"],[1,1,"Aequora"],[1,1,"Aequora"],[1,1,"Aequora"]],
+        [["q-b02-v0003-w002"],"qui",[2,2,"qui"],[2,2,"qui"],[2,2,"qui"],[2,2,"qui"]],
+        [["q-b02-v0003-w003"],"fecit",[3,3,"fecit"],[3,3,"fecit"],[3,3,"fecit"],[3,3,"fecit"]],
+        [["q-b02-v0003-w004"],"qui",[4,4,"qui"],[4,4,"qui"],[4,4,"qui"],[4,4,"qui"]],
+        [["q-b02-v0003-w005"],"certo",[5,5,"certo"],[5,5,"certo"],[5,5,"certo"],[5,5,"certo"]],
+        [["q-b02-v0003-w006"],"et",[6,6,"et"],[6,6,"et"],[6,6,"et"],[6,6,"et"]],
+        [["q-b02-v0003-w007"],"numine",[7,7,"numine"],[7,7,"numine"],[7,7,"numine"],[7,7,"numine"]],
+        [["q-b02-v0003-w008"],"torquet",[8,8,"torquet"],[8,8,"torquet"],[8,8,"torquet"],[8,8,"torquet"]]
+      ]
+    },
+    {
+      "referenceVerse": "q-b02-v0004",
+      "witnessVerses": [
+        "bergamo-b2-v004",
+        "berlin542-b2-v004",
+        "bergantini1740-b2-v004",
+        "ellissen1857-b2-v004"
+      ],
+      "rows": [
+        [["q-b02-v0004-w001"],"Haud",[1,1,"Haud"],[1,1,"Haud"],[1,1,"Haud"],[1,1,"Haud"]],
+        [["q-b02-v0004-w002"],"ultra",[2,2,"ultra"],[2,2,"ultra"],[2,2,"ultra"],[2,2,"ultra"]],
+        [["q-b02-v0004-w003"],"est",[3,3,"est"],[3,3,"est"],[3,3,"est"],[3,3,"est"]],
+        [["q-b02-v0004-w004"],"rabiem",[4,4,"rabiem"],[4,4,"rabiem"],[4,4,"rabiem"],[4,4,"rabiem"]],
+        [["q-b02-v0004-w005"],"passus",[5,5,"passus"],[5,5,"passus"],[5,5,"passus"],[5,5,"passus"]],
+        [["q-b02-v0004-w006"],"procedere",[6,6,"procedere"],[6,6,"procedere"],[6,6,"procedere"],[6,6,"procedere"]],
+        [["q-b02-v0004-w007"],"tantam",[7,7,"tantam"],[7,7,"tantam"],[7,7,"tantam"],[7,7,"tantam"]]
+      ]
+    },
+    {
+      "referenceVerse": "q-b02-v0005",
+      "witnessVerses": [
+        "bergamo-b2-v005",
+        "berlin542-b2-v005",
+        "bergantini1740-b2-v005",
+        "ellissen1857-b2-v005"
+      ],
+      "rows": [
+        [["q-b02-v0005-w001"],"Impune",[1,1,"Impune"],[1,1,"Impune"],[1,1,"Impune"],[1,1,"Impune"]],
+        [["q-b02-v0005-w002"],"ad",[2,2,"ad"],[2,2,"ad"],[2,2,"ad"],[2,2,"ad"]],
+        [["q-b02-v0005-w003"],"quaestum",[3,3,"quaestum"],[3,3,"questum"],[3,3,"quaestum"],[3,3,"quaestum"]],
+        [["q-b02-v0005-w004"],"nam",[4,4,"nam"],[4,4,"nam"],[4,4,"nam"],[4,4,"nam"]],
+        [["q-b02-v0005-w005"],"dum",[5,5,"dum"],[5,5,"dum"],[5,5,"dum"],[5,5,"dum"]],
+        [["q-b02-v0005-w006"],"rex",[6,6,"rex"],[6,6,"rex"],[6,6,"rex"],[6,6,"rex"]],
+        [["q-b02-v0005-w007"],"improbus",[7,7,"improbus"],[7,7,"improbus"],[7,7,"improbus"],[7,7,"improbus"]],
+        [["q-b02-v0005-w008"],"omni",[8,8,"omni"],[8,8,"omni"],[8,8,"omni"],[8,8,"omni"]]
+      ]
+    },
+    {
+      "referenceVerse": "q-b02-v0006",
+      "witnessVerses": [
+        "bergamo-b2-v006",
+        "berlin542-b2-v006",
+        "bergantini1740-b2-v006",
+        "ellissen1857-b2-v006"
+      ],
+      "rows": [
+        [["q-b02-v0006-w001"],"Fraude",[1,1,"Fraude"],[1,1,"Fraude"],[1,1,"Fraude"],[1,1,"Fraude"]],
+        [["q-b02-v0006-w002"],"refert",[2,2,"refert"],[2,2,"refert"],[2,2,"refert"],[2,2,"refert"]],
+        [["q-b02-v0006-w003"],"fidei",[3,3,"fidei"],[3,3,"fidei"],[3,3,"fidei"],[3,3,"fidei"]],
+        [["q-b02-v0006-w004"],"misteria",[4,4,"mysteria"],[4,4,"misteria"],[4,4,"misteria"],[4,4,"mysteria"]],
+        [["q-b02-v0006-w005"],"dumque",[5,5,"dumque"],[5,5,"dumque"],[5,5,"dumque"],[5,5,"dumque"]],
+        [["q-b02-v0006-w006"],"timeri",[6,6,"timeri"],[6,6,"timeri"],[6,6,"timeri"],[6,6,"timeri"]]
+      ]
+    },
+    {
+      "referenceVerse": "q-b02-v0007",
+      "witnessVerses": [
+        "bergamo-b2-v007",
+        "berlin542-b2-v007",
+        "bergantini1740-b2-v007",
+        "ellissen1857-b2-v007"
+      ],
+      "rows": [
+        [["q-b02-v0007-w001"],"A",[1,1,"A"],[1,1,"A"],[1,1,"A"],[1,1,"A"]],
+        [["q-b02-v0007-w002"],"Teucro",[2,2,"teucro"],[2,2,"teucro"],[2,2,"Teucro"],[2,2,"Teucro"]],
+        [["q-b02-v0007-w003"],"simulans",[3,3,"simulans"],[3,3,"simulas"],[3,3,"simulans"],[3,3,"simulans"]],
+        [["q-b02-v0007-w004"],"quaerit",[4,4,"quaerit"],[4,4,"querit"],[4,4,"quaerit"],[4,4,"quaerit"]],
+        [["q-b02-v0007-w005"],"ridetque",[5,5,"ridetque"],[5,5,"ridetque"],[5,5,"ridetque"],[5,5,"ridetque"]],
+        [["q-b02-v0007-w006"],"benignum",[6,6,"benignum"],[6,6,"benignum"],[6,6,"benignum"],[6,6,"benignum"]]
+      ]
+    },
+    {
+      "referenceVerse": "q-b02-v0008",
+      "witnessVerses": [
+        "bergamo-b2-v008",
+        "berlin542-b2-v008",
+        "bergantini1740-b2-v008",
+        "ellissen1857-b2-v008"
+      ],
+      "rows": [
+        [["q-b02-v0008-w001"],"Pontificem",[1,1,"Pontificem"],[1,1,"Pontificem"],[1,1,"Pontificem"],[1,1,"Pontificem"]],
+        [["q-b02-v0008-w002"],"cruda",[2,2,"cruda"],[2,2,"cruda"],[2,2,"cruda"],[2,2,"cruda"]],
+        [["q-b02-v0008-w003"],"rapitur",[3,3,"rapitur"],[3,3,"rapitur"],[3,3,"rapitur"],[3,3,"rapitur"]],
+        [["q-b02-v0008-w004"],"sub",[4,4,"sub"],[4,4,"sub"],[4,4,"sub"],[4,4,"sub"]],
+        [["q-b02-v0008-w005"],"tartara",[5,5,"tartara"],[5,5,"tartara"],[5,5,"tartara"],[5,5,"tartara"]],
+        [["q-b02-v0008-w006"],"morte",[6,6,"morte"],[6,6,"morte"],[6,6,"morte"],[6,6,"morte"]]
+      ]
+    },
+    {
+      "referenceVerse": "q-b02-v0009",
+      "witnessVerses": [
+        "bergamo-b2-v009",
+        "berlin542-b2-v009",
+        "bergantini1740-b2-v009",
+        "ellissen1857-b2-v009"
+      ],
+      "rows": [
+        [["q-b02-v0009-w001"],"Haeresis",[1,1,"Aeresis"],[1,1,"Aeresis"],[1,1,"Haeresis"],[1,1,"Haeresis"]],
+        [["q-b02-v0009-w002"],"et",[2,2,"et"],[2,2,"et"],[2,2,"et"],[2,2,"et"]],
+        [["q-b02-v0009-w003"],"princeps",[3,3,"princeps"],[3,3,"princeps"],[3,3,"princeps"],[3,3,"princeps"]],
+        [["q-b02-v0009-w004"],"Marcus",[4,4,"marcus"],[4,4,"marcus"],[4,4,"Marcus"],[4,4,"Marcus"]],
+        [["q-b02-v0009-w005"],"manifesta",[5,5,"manifesta"],[5,5,"manifesta"],[5,5,"manifesta"],[5,5,"manifesta"]],
+        [["q-b02-v0009-w006"],"rependit",[6,6,"rependit"],[6,6,"rependit"],[6,6,"rependit"],[6,6,"rependit"]]
+      ]
+    },
+    {
+      "referenceVerse": "q-b02-v0010",
+      "witnessVerses": [
+        "bergamo-b2-v010",
+        "berlin542-b2-v010",
+        "bergantini1740-b2-v010",
+        "ellissen1857-b2-v010"
+      ],
+      "rows": [
+        [["q-b02-v0010-w001"],"Supplicia",[1,1,"Supplicia"],[1,1,"Supplitia"],[1,1,"Supplicia"],[1,1,"Supplicia"]],
+        [["q-b02-v0010-w002"],"exemplum",[2,2,"exemplum"],[2,2,"exemplum"],[2,2,"exemplum"],[2,2,"exemplum"]],
+        [["q-b02-v0010-w003"],"cunctis",[3,3,"cunctis"],[3,3,"cunctis"],[3,3,"cunctis"],[3,3,"cunctis"]],
+        [["q-b02-v0010-w004"],"nam",[4,4,"nam"],[4,4,"nam"],[4,4,"nam"],[4,4,"nam"]],
+        [["q-b02-v0010-w005"],"putrida",[5,5,"putrida"],[5,5,"putrida"],[5,5,"putrida"],[5,5,"putrida"]],
+        [["q-b02-v0010-w006"],"vivus",[6,6,"uiuus"],[6,6,"uiuus"],[6,6,"vivus"],[6,6,"vivus"]]
+      ]
+    },
+    {
+      "referenceVerse": "q-b02-v0011",
+      "witnessVerses": [
+        "bergamo-b2-v011",
+        "berlin542-b2-v011",
+        "bergantini1740-b2-v011",
+        "ellissen1857-b2-v011"
+      ],
+      "rows": [
+        [["q-b02-v0011-w001"],"Pectore",[1,1,"Pectore"],[1,1,"Pectore"],[1,1,"Pectore"],[1,1,"Pectore"]],
+        [["q-b02-v0011-w002"],"concepta",[2,2,"concepta"],[2,2,"concepta"],[2,2,"concepta"],[2,2,"concepta"]],
+        [["q-b02-v0011-w003"],"ut",[3,3,"ut"],[3,3,"ut"],[3,3,"ut"],[3,3,"ut"]],
+        [["q-b02-v0011-w004"],"mendacia",[4,4,"mendacia"],[4,4,"mendatia"],[4,4,"mendacia"],[4,4,"mendacia"]],
+        [["q-b02-v0011-w005"],"fuderat",[5,5,"fuderat"],[5,5,"fuderat"],[5,5,"fuderat"],[5,5,"fuderat"]],
+        [["q-b02-v0011-w006"],"olim",[6,6,"olim"],[6,6,"olim"],[6,6,"olim"],[6,6,"olim"]]
+      ]
+    },
+    {
+      "referenceVerse": "q-b02-v0012",
+      "witnessVerses": [
+        "bergamo-b2-v012",
+        "berlin542-b2-v012",
+        "bergantini1740-b2-v012",
+        "ellissen1857-b2-v012"
+      ],
+      "rows": [
+        [["q-b02-v0012-w001"],"Foeda",[1,1,"Foeda"],[1,1,"Foeda"],[1,1,"Foeda"],[1,1,"Foeda"]],
+        [["q-b02-v0012-w002"],"nefasque",[2,2,"nephasque"],[2,2,"nefasque"],[2,2,"nefasque"],[2,2,"nefasque"]],
+        [["q-b02-v0012-w003"],"omne",[3,3,"omne"],[3,3,"omne"],[3,3,"omne"],[3,3,"omne"]],
+        [["q-b02-v0012-w004"],"tetro",[4,4,"tetro"],[4,4,"tetro"],[4,4,"tetro"],[4,4,"tetro"]],
+        [["q-b02-v0012-w005"],"eructaverat",[5,5,"eructaverat"],[5,5,"eructauerat"],[5,5,"eructaverat"],[5,5,"eructaverat"]],
+        [["q-b02-v0012-w006"],"ore",[6,6,"ore"],[6,6,"ore"],[6,6,"ore"],[6,6,"ore"]]
+      ]
+    },
+    {
+      "referenceVerse": "q-b02-v0013",
+      "witnessVerses": [
+        "bergamo-b2-v013",
+        "berlin542-b2-v013",
+        "bergantini1740-b2-v013",
+        "ellissen1857-b2-v013"
+      ],
+      "rows": [
+        [["q-b02-v0013-w001"],"Sic",[1,1,"Sic"],[1,1,"Sic"],[1,1,"Sic"],[1,1,"Sic"]],
+        [["q-b02-v0013-w002"],"moriens",[2,2,"moriens"],[2,2,"moriens"],[2,2,"moriens"],[2,2,"moriens"]],
+        [["q-b02-v0013-w003"],"quibus",[3,3,"quibus"],[3,3,"quibus"],[3,3,"quibus"],[3,3,"quibus"]],
+        [["q-b02-v0013-w004"],"ora",[4,4,"ora"],[4,4,"ora"],[4,4,"ora"],[4,4,"ora"]],
+        [["q-b02-v0013-w005"],"suus",[5,5,"suus"],[5,5,"suus"],[5,5,"suus"],[5,5,"suus"]],
+        [["q-b02-v0013-w006"],"defluxus",[6,6,"defluxus"],[6,6,"defluxus"],[6,6,"defluxus"],[6,6,"defluxus"]],
+        [["q-b02-v0013-w007"],"ad",[7,7,"ad"],[7,7,"ad"],[7,7,"ad"],[7,7,"ad"]],
+        [["q-b02-v0013-w008"],"una",[8,8,"ima"],[8,8,"ima"],[8,8,"una"],[8,8,"una"]]
+      ]
+    },
+    {
+      "referenceVerse": "q-b02-v0014",
+      "witnessVerses": [
+        "bergamo-b2-v014",
+        "berlin542-b2-v014",
+        "bergantini1740-b2-v014",
+        "ellissen1857-b2-v014"
+      ],
+      "rows": [
+        [["q-b02-v0014-w001"],"Ventris",[1,1,"Ventris"],[1,1,"Ventris"],[1,1,"Ventris"],[1,1,"Ventris"]],
+        [["q-b02-v0014-w002"],"erat",[2,2,"erat"],[2,2,"erat"],[2,2,"erat"],[2,2,"erat"]],
+        [["q-b02-v0014-w003"],"corrupta",[3,3,"corupta"],[3,3,"corupta"],[3,3,"corrupta"],[3,3,"corrupta"]],
+        [["q-b02-v0014-w004"],"vomit",[4,4,"vomit"],[4,4,"uomit"],[4,4,"vomit"],[4,4,"vomit"]],
+        [["q-b02-v0014-w005"],"per",[5,5,"per"],[5,5,"per"],[5,5,"per"],[5,5,"per"]],
+        [["q-b02-v0014-w006"],"pectus",[6,6,"pectus"],[6,6,"pectus"],[6,6,"pectus"],[6,6,"pectus"]],
+        [["q-b02-v0014-w007"],"anhelum",[7,7,"anhelum"],[7,7,"anhelum"],[7,7,"anhelum"],[7,7,"anhelum"]]
+      ]
+    },
+    {
+      "referenceVerse": "q-b02-v0015",
+      "witnessVerses": [
+        "bergamo-b2-v015",
+        "berlin542-b2-v015",
+        "bergantini1740-b2-v015",
+        "ellissen1857-b2-v015"
+      ],
+      "rows": [
+        [["q-b02-v0015-w001"],"Mansa",[1,1,"Mansa"],[1,1,"Mansa"],[1,1,"Mansa"],[1,1,"Mansa"]],
+        [["q-b02-v0015-w002"],"et",[2,2,"et"],[2,2,"et"],[2,2,"et"],[2,2,"et"]],
+        [["q-b02-v0015-w003"],"sic",[3,3,"sic"],[3,3,"sic"],[3,3,"sic"],[3,3,"sic"]],
+        [["q-b02-v0015-w004"],"stomachi",[4,4,"stomachi"],[4,4,"stomaci"],[4,4,"stomachi"],[4,4,"stomachi"]],
+        [["q-b02-v0015-w005"],"tetro",[5,5,"tetro"],[5,5,"tetro"],[5,5,"tetro"],[5,5,"tetro"]],
+        [["q-b02-v0015-w006"],"internectus",[6,6,"internectus"],[6,6,"internectus"],[6,6,"internectus"],[6,6,"internectus"]],
+        [["q-b02-v0015-w007"],"odore",[7,7,"odore"],[7,7,"odore"],[7,7,"odore"],[7,7,"odore"]],
+        [["q-b02-v0015-w008"],"est",[8,8,"est"],[8,8,"est"],[8,8,"est"],[8,8,"est"]]
+      ]
+    },
+    {
+      "referenceVerse": "q-b02-v0016",
+      "witnessVerses": [
+        "bergamo-b2-v016",
+        "berlin542-b2-v016",
+        "bergantini1740-b2-v016",
+        "ellissen1857-b2-v016"
+      ],
+      "rows": [
+        [["q-b02-v0016-w001"],"O",[1,1,"O"],[1,1,"O"],[1,1,"O"],[1,1,"O"]],
+        [["q-b02-v0016-w002"],"vere",[2,2,"uexi"],[2,2,"ueri"],[2,2,"vere"],[2,2,"vere"]],
+        [["q-b02-v0016-w003"],"immemores",[3,3,"immemores"],[3,3,"immemores"],[3,3,"immemores"],[3,3,"immemores"]],
+        [["q-b02-v0016-w004"],"graii",[4,4,"graii"],[4,4,"graii"],[4,4,"graii"],[4,4,"graji"]],
+        [["q-b02-v0016-w005"],"o",[5,5,"o"],[5,5,"o"],[5,5,"o"],[5,5,"o"]],
+        [["q-b02-v0016-w006"],"virtutis",[6,6,"virtutis"],[6,6,"uirtutis"],[6,6,"virtutis"],[6,6,"virtutis"]],
+        [["q-b02-v0016-w007"],"inanes",[7,7,"inanes"],[7,7,"inannes"],[7,7,"inanes"],[7,7,"inanes"]]
+      ]
+    },
+    {
+      "referenceVerse": "q-b02-v0017",
+      "witnessVerses": [
+        "bergamo-b2-v017",
+        "berlin542-b2-v017",
+        "bergantini1740-b2-v017",
+        "ellissen1857-b2-v017"
+      ],
+      "rows": [
+        [["q-b02-v0017-w001","q-b02-v0017-w002"],"Non igitur",[1,2,"Pectora non"],[1,2,"Pectora non"],[1,2,"Non igitur"],[1,2,"Non igitur"]],
+        [["q-b02-v0017-w003"],"clarum",[3,3,"clarum"],[3,3,"clarum"],[3,3,"clarum"],[3,3,"clarum"]],
+        [["q-b02-v0017-w004"],"vobis",[4,4,"vobis"],[4,4,"uobis"],[4,4,"vobis"],[4,4,"vobis"]],
+        [["q-b02-v0017-w005"],"pro",[5,5,"pro"],[5,5,"pro"],[5,5,"pro"],[5,5,"pro"]],
+        [["q-b02-v0017-w006"],"crimine",[6,6,"crine"],[6,6,"crine"],[6,6,"crimine"],[6,6,"crimine"]],
+        [["q-b02-v0017-w007"],"poenam",[7,7,"poenam"],[7,7,"poenam"],[7,7,"poenam"],[7,7,"poenam"]]
+      ],
+      "review": "Check the expansion of crine in Bergamo and Berlin independently."
+    },
+    {
+      "referenceVerse": "q-b02-v0018",
+      "witnessVerses": [
+        "bergamo-b2-v018",
+        "berlin542-b2-v018",
+        "bergantini1740-b2-v018",
+        "ellissen1857-b2-v018"
+      ],
+      "rows": [
+        [["q-b02-v0018-w001"],"Infando",[1,1,"Infando"],[1,1,"Infando"],[1,1,"Infando"],[1,1,"Infando"]],
+        [["q-b02-v0018-w002"],"hanc",[2,2,"hunc"],[2,2,"hunc"],[2,2,"hanc"],[2,2,"hanc"]],
+        [["q-b02-v0018-w003"],"habuisse",[3,3,"habuisse"],[3,3,"habuisse"],[3,3,"habuisse"],[3,3,"habuisse"]],
+        [["q-b02-v0018-w004"],"fuit",[4,4,"fuit"],[4,4,"fuit"],[4,4,"fuit"],[4,4,"fuit"]],
+        [["q-b02-v0018-w005"],"non",[5,5,"non"],[5,5,"non"],[5,5,"non"],[5,5,"non"]],
+        [["q-b02-v0018-w006"],"terruit",[6,6,"terruit"],[6,6,"terruit"],[6,6,"terruit"],[6,6,"terruit"]],
+        [["q-b02-v0018-w007"],"et",[7,7,"hoc"],[7,7,"hoc"],[7,7,"et"],[7,7,"et"]],
+        [["q-b02-v0018-w008"],"te",[8,8,"te"],[8,8,"te"],[8,8,"te"],[8,8,"te"]]
+      ]
+    },
+    {
+      "referenceVerse": "q-b02-v0019",
+      "witnessVerses": [
+        "bergamo-b2-v019",
+        "berlin542-b2-v019",
+        "bergantini1740-b2-v019",
+        "ellissen1857-b2-v019"
+      ],
+      "rows": [
+        [["q-b02-v0019-w001","q-b02-v0019-w002"],"Constantina polis",[1,1,"Constantinapolis"],[1,1,"Constantinapolis"],[1,2,"Constantina polis"],[1,2,"Constantina polis"]],
+        [["q-b02-v0019-w003"],"genus",[2,2,"genus"],[2,2,"genus"],[3,3,"genus"],[3,3,"genus"]],
+        [["q-b02-v0019-w004"],"hoc",[3,3,"hoc"],[3,3,"hoc"],[4,4,"hoc"],[4,4,"hoc"]],
+        [["q-b02-v0019-w005"],"dum",[4,4,"dum"],[4,4,"dum"],[5,5,"dum"],[5,5,"dum"]],
+        [["q-b02-v0019-w006"],"videras",[5,5,"uideris"],[5,5,"uideris"],[6,6,"videras"],[6,6,"videras"]],
+        [["q-b02-v0019-w007"],"horrens",[6,6,"horrens"],[6,6,"horrens"],[7,7,"horrens"],[7,7,"horrens"]]
+      ]
+    },
+    {
+      "referenceVerse": "q-b02-v0020",
+      "witnessVerses": [
+        "bergamo-b2-v020",
+        "berlin542-b2-v020",
+        "bergantini1740-b2-v020",
+        "ellissen1857-b2-v020"
+      ],
+      "rows": [
+        [["q-b02-v0020-w001"],"Mortis",[1,1,"Mortis"],[1,1,"Mortis"],[1,1,"Mortis"],[1,1,"Mortis"]],
+        [["q-b02-v0020-w002"],"inauditae",[2,2,"inaudite"],[2,2,"inaudite"],[2,2,"inauditae"],[2,2,"inauditae"]],
+        [["q-b02-v0020-w003"],"Christi",[3,3,"Christi"],[3,3,"Christi"],[3,3,"Christi"],[3,3,"Christi"]],
+        [["q-b02-v0020-w004"],"infensissimus",[4,4,"infensissimus"],[4,4,"infensissimus"],[4,4,"infensissimus"],[4,4,"infensissimus"]],
+        [["q-b02-v0020-w005"],"hostis",[5,5,"hostis"],[5,5,"hostis"],[5,5,"hostis"],[5,5,"hostis"]]
+      ]
+    },
+    {
+      "referenceVerse": "q-b02-v0021",
+      "witnessVerses": [
+        "bergamo-b2-v021",
+        "berlin542-b2-v021",
+        "bergantini1740-b2-v021",
+        "ellissen1857-b2-v021"
+      ],
+      "rows": [
+        [["q-b02-v0021-w001"],"Impius",[1,1,"Arrius"],[1,1,"Arrius"],[1,1,"Impius"],[1,1,"Impius"]],
+        [["q-b02-v0021-w002"],"et",[2,2,"et"],[2,2,"et"],[2,2,"et"],[2,2,"et"]],
+        [["q-b02-v0021-w003"],"pestis",[3,3,"pestis"],[3,3,"pestis"],[3,3,"pestis"],[3,3,"pestis"]],
+        [["q-b02-v0021-w004"],"mundi",[4,4,"mondi"],[4,4,"mundi"],[4,4,"mundi"],[4,4,"mundi"]],
+        [["q-b02-v0021-w005"],"mysteria",[5,5,"mysteria"],[5,5,"misteria"],[5,5,"mysteria"],[5,5,"mysteria"]],
+        [["q-b02-v0021-w006"],"contra",[6,6,"contra"],[6,6,"contra"],[6,6,"contra"],[6,6,"contra"]]
+      ]
+    },
+    {
+      "referenceVerse": "q-b02-v0022",
+      "witnessVerses": [
+        "bergamo-b2-v022",
+        "berlin542-b2-v022",
+        "bergantini1740-b2-v022",
+        "ellissen1857-b2-v022"
+      ],
+      "rows": [
+        [["q-b02-v0022-w001"],"Crimina",[1,1,"Crimina"],[1,1,"Crimina"],[1,1,"Crimina"],[1,1,"Crimina"]],
+        [["q-b02-v0022-w002"],"commentus",[2,2,"commentus"],[2,2,"commentans"],[2,2,"commentus"],[2,2,"commentus"]],
+        [["q-b02-v0022-w003"],"fidei",[3,3,"fidei"],[3,3,"fidei"],[3,3,"fidei"],[3,3,"fidei"]],
+        [["q-b02-v0022-w004"],"dum",[4,4,"dum"],[4,4,"dum"],[4,4,"dum"],[4,4,"dum"]],
+        [["q-b02-v0022-w005"],"perstat",[5,5,"perstat"],[5,5,"perstat"],[5,5,"perstat"],[5,5,"perstat"]],
+        [["q-b02-v0022-w006"],"et",[6,6,"et"],[6,6,"et"],[6,6,"et"],[6,6,"et"]],
+        [["q-b02-v0022-w007"],"acri",[7,7,"acri"],[7,7,"acri"],[7,7,"acri"],[7,7,"acri"]]
+      ]
+    },
+    {
+      "referenceVerse": "q-b02-v0023",
+      "witnessVerses": [
+        "bergamo-b2-v023",
+        "berlin542-b2-v023",
+        "bergantini1740-b2-v023",
+        "ellissen1857-b2-v023"
+      ],
+      "rows": [
+        [["q-b02-v0023-w001"],"Audacique",[1,1,"Audaciique"],[1,1,"Audacique"],[1,1,"Audacique"],[1,1,"Audacique"]],
+        [["q-b02-v0023-w002"],"nimis",[2,2,"nimis"],[2,2,"nimis"],[2,2,"nimis"],[2,2,"nimis"]],
+        [["q-b02-v0023-w003"],"verbo",[3,3,"uerbo"],[3,3,"uerbo"],[3,3,"verbo"],[3,3,"verbo"]],
+        [["q-b02-v0023-w004"],"convellere",[4,4,"convellere"],[4,4,"convellere"],[4,4,"convellere"],[4,4,"convellere"]],
+        [["q-b02-v0023-w005"],"certat",[5,5,"certat"],[5,5,"certat"],[5,5,"certat"],[5,5,"certat"]]
+      ]
+    },
+    {
+      "referenceVerse": "q-b02-v0024",
+      "witnessVerses": [
+        "bergamo-b2-v024",
+        "berlin542-b2-v024",
+        "bergantini1740-b2-v024",
+        "ellissen1857-b2-v024"
+      ],
+      "rows": [
+        [["q-b02-v0024-w001"],"Arius",[1,1,"Impius"],[1,1,"Impius"],[1,1,"Arius"],[1,1,"Arius"]],
+        [["q-b02-v0024-w002"],"fundata",[2,2,"fundata"],[2,2,"fundata"],[2,2,"fundata"],[2,2,"fundata"]],
+        [["q-b02-v0024-w003"],"Dei",[3,3,"dei"],[3,3,"dei"],[3,3,"Dei"],[3,3,"dei"]],
+        [["q-b02-v0024-w004"],"incommota",[4,4,"incommota"],[4,4,"incommota"],[4,4,"incommota"],[4,4,"incommota"]],
+        [["q-b02-v0024-w005"],"potenti",[5,5,"potenti"],[5,5,"potenti"],[5,5,"potenti"],[5,5,"potenti"]]
+      ]
+    }
+  ]
+}
