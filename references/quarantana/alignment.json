@@ -1,7 +1,7 @@
 {
   "reference": "quarantana.xml",
-  "sourceCommit": "9e5ba046136064c99efb997a9ae2af5cf6cdf3fc",
-  "status": "Provisional. No readings adopted.",
+  "initialSourceCommit": "9e5ba046136064c99efb997a9ae2af5cf6cdf3fc",
+  "status": "Provisional. The expansion at II.17 has been adopted.",
   "convention": "Each row contains reference word IDs, reference text, then witness readings in the listed order. Each reading gives first and last word (1-based inclusive) and transcribed text. Count words within each verse, including expansions and excluding notes and punctuation. Recheck after either text changes.",
   "witnessOrder": [
     "bergamo",
@@ -12,11 +12,11 @@
   "sources": {
     "bergamo": {
       "path": "../../sources/tei/bergamo.xml",
-      "blob": "59dbd55fc03def82ede976f8286eca67c3be076c"
+      "blob": "99c89d2360a936d9cb5fe2352dcd14d4b18b37ba"
     },
     "berlin": {
       "path": "../../sources/tei/berlin.xml",
-      "blob": "0a02eaeb7684b4e288bc1f5b929173f2b45f9931"
+      "blob": "a93108b13ea5eaced8c110fca67f9c35673bb143"
     },
     "bergantini_1740": {
       "path": "../../sources/tei/bergantini_1740.xml",
@@ -324,10 +324,10 @@
         [["q-b02-v0017-w003"],"clarum",[3,3,"clarum"],[3,3,"clarum"],[3,3,"clarum"],[3,3,"clarum"]],
         [["q-b02-v0017-w004"],"vobis",[4,4,"vobis"],[4,4,"uobis"],[4,4,"vobis"],[4,4,"vobis"]],
         [["q-b02-v0017-w005"],"pro",[5,5,"pro"],[5,5,"pro"],[5,5,"pro"],[5,5,"pro"]],
-        [["q-b02-v0017-w006"],"crimine",[6,6,"crine"],[6,6,"crine"],[6,6,"crimine"],[6,6,"crimine"]],
+        [["q-b02-v0017-w006"],"crimine",[6,6,"crimine"],[6,6,"crimine"],[6,6,"crimine"],[6,6,"crimine"]],
         [["q-b02-v0017-w007"],"poenam",[7,7,"poenam"],[7,7,"poenam"],[7,7,"poenam"],[7,7,"poenam"]]
       ],
-      "review": "Check the expansion of crine in Bergamo and Berlin independently."
+      "review": "Editorial expansion adopted in Bergamo and Berlin: crimine."
     },
     {
       "referenceVerse": "q-b02-v0018",

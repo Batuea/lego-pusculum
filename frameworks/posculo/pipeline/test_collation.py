@@ -52,7 +52,7 @@ class Collation(unittest.TestCase):
                             self.assertTrue(
                                 all("locus" not in t for t in group if t["text"] == "fidei")
                             )
-        self.assertEqual(sum(len(places) for places, _ in expected.values()), 58)
+        self.assertEqual(sum(len(places) for places, _ in expected.values()), 57)
 
     def test_tied_comma_in_both_directions(self):
         for first, second in itertools.permutations(["a , b", "a b ,"]):

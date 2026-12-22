@@ -50,7 +50,7 @@ The schema and accompanying TEI Consortium licence were copied from the local oX
 
 ## Open decisions and limits
 
-All 58 loci remain unreviewed. The program supplies no judgement on the relationship between *commentus* and *commentans*, the status of the readings in II.21 and II.24, or the interpretation of uncertain words. The current lexical review list in the build report includes *Audaciique*, *crine*, *ima*, *internectus*, *simulas*, *uexi* and *una*. The editor decides how to handle these forms and the inconsistent marking of abbreviations.
+All 57 loci remain unreviewed. The program supplies no judgement on the relationship between *commentus* and *commentans*, the status of the readings in II.21 and II.24, or the interpretation of uncertain words. The current lexical review list in the build report includes *Audaciique*, *ima*, *internectus*, *simulas*, *uexi* and *una*. The editor decides how to handle these forms and the inconsistent marking of abbreviations.
 
 Only one book is exported at a time. Adding a real witness requires verified source files, credits and reviewed image links. Partial verses must be marked in the registry when the XML alone cannot identify them. PAGE line order is weak evidence, especially with marginalia. The comparison remains progressive and can change when a witness is added. No Berlin 534 transcription, new translation, editorial classification or multi-book navigation has been supplied.
 
